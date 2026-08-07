@@ -317,8 +317,8 @@ Description and comments:    Client for Wi-Fi Protected Access (WPA)
 Release Location:            Mirror
 --------------------------------------------
 
-Package:                     sof-zephyr-2.16.0-1469c18
-Version:                     2.16.0
+Package:                     sof-zephyr-2.15.8-6589967
+Version:                     2.15.8
 Outgoing License:            Apache-2.0 
 License File:                LICENSE
 Package Category:            BSP
@@ -331,7 +331,7 @@ Origin:                      NXP (BSD-3-clause)
 
 --------------------------------------------
 
-Package:                     zephyr-demo-imx-4.4.5-22b7be7
+Package:                     zephyr-demo-imx-4.4.5-ca0da25
 Version:                     4.4.5
 Outgoing License:            Apache-2.0 
 License File:                LICENSE
@@ -828,7 +828,7 @@ Origin:                      NXP (proprietary)
 --------------------------------------------
 
 Package:                     mesa.git
-Version:                     26.2.y.imx
+Version:                     26.2.0.imx
 Outgoing License:            MIT 
 License File:                licenses/MIT
 Package Category:            Graphics
@@ -1514,6 +1514,8 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
                              KEYnetik, Inc (Proprietary)
 
 --------------------------------------------
+MCore Processor Packages
+--------------------------------------------
 
 Package:                     imx943-mcore-demo-26.09.00.bin
 Version:                     26.09.00
@@ -1721,7 +1723,7 @@ Origin:                      VeriSilicon Inc. (Apache-2.0) - https://github.com/
 
 --------------------------------------------
 
-Package:                     imx-nxp-ara2-3.0-39124a0.bin
+Package:                     imx-nxp-ara2-3.0-5e6bddb.bin
 Version:                     3.0
 Outgoing License:            LA_OPT_NXP_Software_License v63 May 2025 Additional distribution license granted - Section 2.3 applies
 License File:                LICENSE.txt
