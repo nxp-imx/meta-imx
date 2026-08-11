@@ -11,8 +11,8 @@ LIC_FILES_CHKSUM = "file://COPYING;md5=ef4f968b9dae8ba406390cd617c2301d"
 inherit fsl-eula-unpack pkgconfig deploy
 
 SRC_URI = "${FSL_MIRROR}/${BPN}-${PV}-${IMX_SRCREV_ABBREV}.bin;fsl-eula=true"
-SRC_URI[sha256sum] = "4388b6d107ad3c418d3e93e7e4dddb270a83a04bb1fd081703bcac81c10c6e9f"
-IMX_SRCREV_ABBREV = "3324e80"
+SRC_URI[sha256sum] = "7cb57f6c97a91b66412075c72590c9367da831ce1fddda8bd38895d08e01b890"
+IMX_SRCREV_ABBREV = "1c41cd8"
 
 S = "${UNPACKDIR}/${BPN}-${PV}-${IMX_SRCREV_ABBREV}"
 
