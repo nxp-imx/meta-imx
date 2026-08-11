@@ -72,7 +72,7 @@ Origin:                      NXP (GPL-2.0)
 --------------------------------------------
 
 Package:                     imx-sm.git
-Version:                     2026q2
+Version:                     2026q3
 Outgoing License:            BSD-3-Clause 
 License File:                LICENSE.txt
 Package Category:            BSP
@@ -86,7 +86,7 @@ Origin:                      NXP (BSD-3-Clause)
 
 --------------------------------------------
 
-Package:                     imx-sc-firmware-1.19.0-3324e80.bin
+Package:                     imx-sc-firmware-1.19.0-1c41cd8.bin
 Version:                     1.19.0
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                COPYING
@@ -1765,7 +1765,7 @@ Origin:                      NXP (GPL-2.0-only)
 --------------------------------------------
 
 Package:                     optimum-ara.git
-Version:                     1.0.1
+Version:                     1.1.0
 Outgoing License:            Apache-2.0 
 License File:                LICENSE.txt
 Package Category:            MachineLearning
