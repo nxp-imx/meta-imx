@@ -10,6 +10,6 @@ PV = "4.11.2+git"
 SRCBRANCH = "master"
 IMXPARSER_SRC ?= "git://github.com/nxp-imx/imx-parser;protocol=https"
 SRC_URI = "${IMXPARSER_SRC};branch=${SRCBRANCH}"
-SRCREV = "b6331497f12fe97c7b60499d688fa1fa0c4dfe09"
+SRCREV = "910db8d712a31519da93e2c9abf093cc8445be4d"
 
 CFLAGS += "-Wno-error=pointer-to-int-cast -Wno-error=int-to-pointer-cast"
