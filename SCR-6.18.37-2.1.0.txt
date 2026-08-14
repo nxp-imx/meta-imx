@@ -516,6 +516,18 @@ Origin:                      NXP (BSD-3-Clause)
 
 --------------------------------------------
 
+Package:                     keyctl_caam.git
+Version:                     
+Outgoing License:            BSD-3-Clause 
+License File:                LICENSE
+Package Category:            BSP
+Type of Content:             source
+Description and comments:    NXP i.MX keyctl tool to manage CAAM Keys
+Release Location:            https://github.com/nxp-imx/keyctl_caam -b lf-6.18.37-2.1.0
+Origin:                      NXP (BSD-3-Clause)
+
+--------------------------------------------
+
 Package:                     oem-prov-app.git
 Version:                     
 Outgoing License:            BSD-3-Clause 
@@ -537,18 +549,6 @@ Type of Content:             source
 Description and comments:    i.MX fork of an OpenSSL provider that allows direct interfacing with pkcs11 drivers
 Release Location:            https://github.com/nxp-imx/pkcs11-provider.git -b lf-6.18.37-2.1.0
 Origin:                   Latchset (Apache-2.0) - https://github.com/latchset/pkcs11-provider
-
---------------------------------------------
-
-Package:                     keyctl_caam.git
-Version:                     
-Outgoing License:            BSD-3-Clause 
-License File:                LICENSE
-Package Category:            BSP
-Type of Content:             source
-Description and comments:    NXP i.MX keyctl tool to manage CAAM Keys
-Release Location:            https://github.com/nxp-imx/keyctl_caam -b lf-6.18.37-2.1.0
-Origin:                      NXP (BSD-3-Clause)
 
 --------------------------------------------
 
@@ -692,19 +692,6 @@ Origin:                      NXP (BSD-3-Clause)
 
 --------------------------------------------
 
-Package:                     mtcp-dpdk.git
-Version:                     25.11
-Outgoing License:            BSD-3-Clause 
-License File:                LICENSE
-Package Category:            BSP
-Type of Content:             source
-Description and comments:    mTCP on DPDK
-Release Location:            https://github.com/nxp-mcuxpresso/mtcp -b lf-6.18.37-2.1.0
-Origin:                      NXP (BSD-3-Clause)
-                             mTCP (BSD-3-Clause) https://github.com/mtcp-stack/mtcp
-
---------------------------------------------
-
 Package:                     imx-xdp-fp.git
 Version:                     1.0.0
 Outgoing License:            GPL-2.0 
@@ -715,6 +702,19 @@ Description and comments:    XDP Fastpath Networking Application
 Release Location:            https://github.com/nxp-imx/imx-xdp-fp -b lf-6.18.37-2.1.0
 Origin:                      NXP (GPL-2.0-or-later)
                              xdp_fpr_user.c - David Ahern (GPL-2.0) - Userspace tool to load XDP program
+
+--------------------------------------------
+
+Package:                     mtcp-dpdk.git
+Version:                     25.11
+Outgoing License:            BSD-3-Clause 
+License File:                LICENSE
+Package Category:            BSP
+Type of Content:             source
+Description and comments:    mTCP on DPDK
+Release Location:            https://github.com/nxp-mcuxpresso/mtcp -b lf-6.18.37-2.1.0
+Origin:                      NXP (BSD-3-Clause)
+                             mTCP (BSD-3-Clause) https://github.com/mtcp-stack/mtcp
 
 --------------------------------------------
 Graphics Packages
@@ -770,7 +770,7 @@ Origin:                      NXP (MIT)
 
 --------------------------------------------
 
-Package:                     imx-gpu-viv-6.4.11.p4.8-aarch32-fb4c556.bin
+Package:                     imx-gpu-viv-6.4.11.p4.8-aarch32-632c88d.bin
 Version:                     6.4.11.p4.8
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                COPYING
@@ -789,7 +789,7 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
 
 --------------------------------------------
 
-Package:                     imx-gpu-viv-6.4.11.p4.8-aarch64-fb4c556.bin
+Package:                     imx-gpu-viv-6.4.11.p4.8-aarch64-632c88d.bin
 Version:                     6.4.11.p4.8
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                COPYING
@@ -808,7 +808,7 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
 
 --------------------------------------------
 
-Package:                     mali-imx-r56p0.0-42b6db8.bin
+Package:                     mali-imx-r56p0.0-203fc39.bin
 Version:                     r56p0.0
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                COPYING
@@ -1723,7 +1723,33 @@ Origin:                      VeriSilicon Inc. (Apache-2.0) - https://github.com/
 
 --------------------------------------------
 
-Package:                     imx-nxp-ara2-3.0-2f205ef.bin
+Package:                     tim-vx-imx.git
+Version:                     1.2.2
+Outgoing License:            MIT 
+License File:                LICENSE
+Package Category:            MachineLearning
+Type of Content:             source
+Description and comments:    Tensor Interface Module for OpenVX
+Release Location:            https://github.com/nxp-imx/tim-vx-imx -b lf-6.18.37-2.1.0
+Origin:                      Vivante Corporation (MIT)
+                             The Khronos Group Inc. (Apache-2.0) - https://www.khronos.org/
+                             The Android Open Source Project (Apache 2.0) - https://developer.android.com/index.html
+
+--------------------------------------------
+
+Package:                     eiq-aaf-connector.git
+Version:                     2.2
+Outgoing License:            LA_OPT_Online Code Hosting NXP_Software_License - v1.4 May 2025 
+License File:                LICENSE
+Package Category:            MachineLearning
+Type of Content:             source
+Description and comments:    REST-based server for inference on LLMs running on i.MX devices with Kinara
+Release Location:            https://github.com/nxp-imx-support/eiq-aaf-connector -b lf-6.18.37-2.1.0
+Origin:                      NXP (LA_OPT_Online Code Hosting NXP_Software_License - v1.4 May 2025)
+
+--------------------------------------------
+
+Package:                     imx-nxp-ara2-3.0-05b99db.bin
 Version:                     3.0
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                LICENSE.txt
@@ -1740,16 +1766,14 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
  
 --------------------------------------------
 
-Package:                     eiq-aaf-connector.git
-Version:                     2.2
-Outgoing License:            LA_OPT_Online Code Hosting NXP_Software_License - v1.4 May 2025 
-License File:                LICENSE
+Package:                     optimum-ara.git
+Version:                     1.1.0
+Outgoing License:            Apache-2.0 
+License File:                LICENSE.txt
 Package Category:            MachineLearning
 Type of Content:             source
-Description and comments:    REST-based server for inference on LLMs running on i.MX devices with Kinara
-Release Location:            https://github.com/nxp-imx-support/eiq-aaf-connector -b lf-6.18.37-2.1.0
-Origin:                      NXP (LA_OPT_Online Code Hosting NXP_Software_License - v1.4 May 2025)
-
+Description and comments:    Hugging Face Optimum extension for running supported models on the Kinara Ara-2 NPU runtime
+Release Location:            https://github.com/nxp/Optimum-Ara -b lf-6.18.37-2.1.0
 --------------------------------------------
 
 Package:                     uiodma-driver.git
@@ -1762,30 +1786,6 @@ Description and comments:    Linux kernel driver providing userspace I/O (UIO) a
 Release Location:            https://github.com/nxp-imx-support/uiodma-driver -b lf-6.18.37-2.1.0
 Origin:                      NXP (GPL-2.0-only)
  
---------------------------------------------
-
-Package:                     optimum-ara.git
-Version:                     1.1.0
-Outgoing License:            Apache-2.0 
-License File:                LICENSE.txt
-Package Category:            MachineLearning
-Type of Content:             source
-Description and comments:    Hugging Face Optimum extension for running supported models on the Kinara Ara-2 NPU runtime
-Release Location:            https://github.com/nxp/Optimum-Ara -b lf-6.18.37-2.1.0
---------------------------------------------
-
-Package:                     tim-vx-imx.git
-Version:                     1.2.2
-Outgoing License:            MIT 
-License File:                LICENSE
-Package Category:            MachineLearning
-Type of Content:             source
-Description and comments:    Tensor Interface Module for OpenVX
-Release Location:            https://github.com/nxp-imx/tim-vx-imx -b lf-6.18.37-2.1.0
-Origin:                      Vivante Corporation (MIT)
-                             The Khronos Group Inc. (Apache-2.0) - https://www.khronos.org/
-                             The Android Open Source Project (Apache 2.0) - https://developer.android.com/index.html
-
 --------------------------------------------
 Tools Packages
 --------------------------------------------
