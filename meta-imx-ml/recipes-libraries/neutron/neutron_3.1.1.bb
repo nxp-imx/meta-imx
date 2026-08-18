@@ -4,7 +4,7 @@ LIC_FILES_CHKSUM = "file://LICENSE.txt;md5=bc649096ad3928ec06a8713b8d787eac"
 SRC_URI = "${NEUTRON_SRC};branch=${SRCBRANCH}"
 NEUTRON_SRC ?= "git://github.com/nxp-imx/neutron.git;protocol=https"
 SRCBRANCH = "main"
-SRCREV = "78addffd74f98348f4ae1770927a107c651de057"
+SRCREV = "b4ce59d4340f111cc8689699036d05e7af08c336"
 
 NEUTRON_TARGET:mx937-nxp-bsp  = "imx952"
 NEUTRON_TARGET:mx952-nxp-bsp  = "imx952"
