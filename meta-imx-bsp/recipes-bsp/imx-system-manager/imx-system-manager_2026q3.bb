@@ -14,6 +14,6 @@ LIC_FILES_CHKSUM = "file://LICENSE.txt;md5=f2a70813bc08547f509361c08b718861"
 SRC_URI = "${IMX_SYSTEM_MANAGER_SRC};branch=${SRCBRANCH}"
 IMX_SYSTEM_MANAGER_SRC ?= "git://github.com/nxp-imx/imx-sm.git;protocol=https"
 SRCBRANCH = "dev"
-SRCREV = "35cea64d1bec4bb44f635cfbf99864c247cfa8ed"
+SRCREV = "0bdea1621f5dd20f906404cc7596eb1e39af10fa"
 
 require imx-system-manager.inc
