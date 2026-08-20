@@ -116,7 +116,7 @@ SRC_URI:remove = "https://gstreamer.freedesktop.org/src/gst-plugins-good/gst-plu
 SRC_URI:prepend = "${GST1.0-PLUGINS-GOOD_SRC};branch=${SRCBRANCH} "
 GST1.0-PLUGINS-GOOD_SRC ?= "git://github.com/nxp-imx/gst-plugins-good.git;protocol=https"
 SRCBRANCH = "imx-1.28.x"
-SRCREV = "e17b88b7923890ce0d44047d439df3fd30c24fd6"
+SRCREV = "0e70ac07f9887d5a83556802e547ee876f59cd9e"
 
 S = "${UNPACKDIR}/${BP}"
 
