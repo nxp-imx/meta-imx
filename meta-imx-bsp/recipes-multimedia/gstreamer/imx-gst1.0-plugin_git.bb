@@ -40,7 +40,7 @@ PV = "4.11.2+git${SRCPV}"
 SRC_URI = "${IMXGST_SRC};branch=${SRCBRANCH}"
 IMXGST_SRC ?= "git://github.com/nxp-imx/imx-gst1.0-plugin.git;protocol=https"
 SRCBRANCH = "master"
-SRCREV = "3071887c2209a92d06e61a4d8668696820703838"
+SRCREV = "a05bfc95c911f5406439707cb6cc01dd7eaa2514"
 
 
 inherit meson pkgconfig use-imx-headers
