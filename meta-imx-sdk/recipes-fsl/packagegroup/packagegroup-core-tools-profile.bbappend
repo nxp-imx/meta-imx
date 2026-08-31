@@ -1,1 +1,1 @@
-VALGRIND += "valgrind-callgrind"
+VALGRIND:imx-nxp-bsp += "valgrind-callgrind"
