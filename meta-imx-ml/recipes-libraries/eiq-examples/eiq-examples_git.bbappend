@@ -1,6 +1,6 @@
 
 SRCBRANCH = "master"
-SRCREV = "2bfc9a0adea1a2dd9a6068e2e93785c3bee03a49"
+SRCREV = "81efd42ac63c80c90273baecf3f3d9043fd906be"
 
 do_install:append() {
     install -d ${D}${bindir}
