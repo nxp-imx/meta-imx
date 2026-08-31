@@ -2,4 +2,4 @@
 require tensorflow-lite-${PV}.inc
 
 SRCBRANCH_vx = "imx-v2.19.0"
-SRCREV_vx = "d2981cb4e2f22d666ba89f5943310f5e0cfb5839"
+SRCREV_vx = "dcc104327668dd03b0469b10979dfff0a18371e4"
