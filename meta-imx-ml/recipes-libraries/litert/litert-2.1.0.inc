@@ -4,7 +4,7 @@ LICENSE_DEPS = "Apache-2.0 & BSD-2-Clause & BSD-3-Clause & MIT & MPL-2.0"
 
 LITERT_SRC ?= "gitsm://github.com/nxp-imx/litert-imx.git;protocol=https"
 SRCBRANCH_litert = "imx-v2.1.0"
-SRCREV_litert = "bedfbb2d274c2a275fcc3b759f38612347eb340b"
+SRCREV_litert = "99894fc13d8b134bbb24e4607e6052bd47e109c0"
 
 # ============================================================================
 # All cmake dependency sources (git, no network access during build)
