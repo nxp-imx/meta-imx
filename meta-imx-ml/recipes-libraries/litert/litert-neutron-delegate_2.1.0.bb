@@ -12,7 +12,7 @@ require litert-${PV}.inc
 
 NEUTRON_DELEGATE_SRC ?= "git://github.com/nxp-imx/tflite-neutron-delegate.git;protocol=https"
 SRCBRANCH_neutron = "main"
-SRCREV_neutron = "a0ba128eed13a4044ecd6510ff9d633742c94e3b"
+SRCREV_neutron = "0c626a8c64720521048fa285bfbef6ee57023cc4"
 
 SRCREV_FORMAT = "neutron_tf"
 
