@@ -19,3 +19,10 @@ WARN_QA:append = " buildpaths"
 INSANE_SKIP:${PN}:remove = "ldflags"
 ERROR_QA:remove = "ldflags"
 WARN_QA:append = " ldflags"
+
+# TEMPORARY (drop once meta-freescale PR #2650 follow-up lands): the base
+# recipe's broad "^kernel-module-.*" makes jailhouse-imx a provider for every
+# kernel-module-* virtual, pulling it into unrelated recipes' task graphs.
+# Scope it to jailhouse's own module. Locale split is empty, so overriding it
+# is harmless.
+PACKAGES_DYNAMIC = "^kernel-module-jailhouse.*"
