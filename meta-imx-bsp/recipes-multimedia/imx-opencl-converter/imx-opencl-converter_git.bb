@@ -11,7 +11,7 @@ PV = "1.1.0+git"
 SRCBRANCH = "master"
 OPENCL_CONVERTER_SRC ?= "git://github.com/nxp-imx/imx-opencl-converter.git;protocol=https"
 SRC_URI = "${OPENCL_CONVERTER_SRC};branch=${SRCBRANCH}"
-SRCREV = "6b5d6956ed3dd028acd2c4026a53baf49871eba4"
+SRCREV = "54a1bc65636258e2fc4bfab05c7f2cfef2ac1e38"
 
 inherit pkgconfig meson
 
