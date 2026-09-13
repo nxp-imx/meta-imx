@@ -9,6 +9,7 @@ inherit meson
 # release branches as of v52 - it now ships only as a GitHub release asset.
 SRC_URI:append = " \
     file://0001-meson-add-pc-file-for-lib_perfetto.patch \
+    file://0001-fix-ifdef-THREAD_SANITIZER-use-if-instead.patch \
     https://github.com/google/perfetto/releases/download/v${PV}/perfetto-cpp-sdk-src.zip;subdir=${BP}/sdk;name=sdk \
     "
 SRC_URI[sdk.sha256sum] = "c6fa3d89aee30f7da39402c9cd178c9f2e344544fda5c2109fd8457e319c3a2f"
