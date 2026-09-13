@@ -1,5 +1,3 @@
-LIC_FILES_CHKSUM = "file://LICENSE;md5=3b06e43f2e368eb8663632d529232353"
-
 FILESEXTRAPATHS:prepend := "${THISDIR}/files:"
 
 SRC_URI += "https://github.com/google/perfetto/releases/download/v${PV}/perfetto-cpp-sdk-src.zip;name=sdk;subdir=${BPN}-${PV}/sdk"
