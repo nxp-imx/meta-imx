@@ -391,6 +391,13 @@ SRCREV = "38a7be5f3f7741e80df402bdab1d46aafdeb9efe"
 
 PACKAGECONFIG:append:imxmali = " panfrost"
 
+# The amd (radeonsi) driver raises the libdrm requirement to >= 2.4.133, which
+# is newer than the libdrm provided for native/nativesdk builds. i.MX SDK host
+# tooling does not need the AMD GPU driver, so drop it to keep the libdrm
+# requirement at the baseline and avoid a do_configure meson failure.
+PACKAGECONFIG:remove:class-native = "amd"
+PACKAGECONFIG:remove:class-nativesdk = "amd"
+
 do_install:append() {
     if ${@bb.utils.contains('PACKAGECONFIG', 'panfrost', 'true', 'false', d)}; then
         # Install a system-wide environment snippet to auto-enable Rusticl on Panfrost GPUs.
