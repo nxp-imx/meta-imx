@@ -4,11 +4,11 @@ DESCRIPTION = "i.MX DSP Wrapper, Firmware Binary, Codec Libraries"
 LICENSE = "Proprietary"
 LIC_FILES_CHKSUM = "file://COPYING;md5=bc649096ad3928ec06a8713b8d787eac"
 
-IMX_SRCREV_ABBREV = "571a57f"
+IMX_SRCREV_ABBREV = "0eb1267"
 
 inherit fsl-eula-recent autotools pkgconfig fsl-eula2-unpack2
 
-SRC_URI[sha256sum] = "ae20a5d58e759c01f0b5400c573849780684aebb4a2ef3d9f8f6963d2fd5e654"
+SRC_URI[sha256sum] = "cd25878e889588f8e9317aa1ea8d1e83871fd5cd574245ca181d72d239fbc9b0"
 
 EXTRA_OECONF = " \
     -datadir=${base_libdir}/firmware \
