@@ -9,9 +9,9 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=fa818a259cbed7ce8bc2a22d35a464fc \
                     file://LICENCE-sof;md5=14abb55d71048ebecff1a104640546b6"
 
 SRC_URI = "${FSL_MIRROR}/${BPN}-${PV}-${IMX_SRCREV_ABBREV}.tar.gz"
-SRC_URI[sha256sum] = "884f0d41cc487e8bcac1ea4462de7e94cc68645a67fc0edbfce3b6ef537c9cc1"
+SRC_URI[sha256sum] = "c485aaf0a59aa5b574c0ce3e99a91ad4fe57e4908286d51638c8210dc35eede3"
 
-IMX_SRCREV_ABBREV = "b6142ca"
+IMX_SRCREV_ABBREV = "c45c4ab"
 
 S = "${UNPACKDIR}/${BP}-${IMX_SRCREV_ABBREV}"
 
