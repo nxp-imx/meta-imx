@@ -165,7 +165,7 @@ SRC_URI:prepend = "${WESTON_SRC};branch=${SRCBRANCH} "
 WESTON_SRC ?= "git://github.com/nxp-imx/weston-imx.git;protocol=https"
 SRC_URI += "file://0001-Revert-protocol-no-found-wayland-scanner-with-Yocto-.patch"
 SRCBRANCH = "weston-imx-10.0.5"
-SRCREV = "6f0dd16edcef709a369b64e3335eb54a88a4323f"
+SRCREV = "7380bf8cfc01a9f7179b5687378467bdb5d1f4df"
 
 # Disable OpenGL for parts with GPU support for 2D but not 3D
 REQUIRED_DISTRO_FEATURES          = "opengl"
