@@ -5,7 +5,7 @@ LIC_FILES_CHKSUM = "file://LICENSE.txt;md5=ef4f968b9dae8ba406390cd617c2301d"
 SRC_URI = "${IMX_FIRMWARE_SRC};branch=${SRCBRANCH}"
 IMX_FIRMWARE_SRC ?= "git://github.com/nxp-imx/imx-firmware.git;protocol=https"
 SRCBRANCH = "master"
-SRCREV = "a8b01e0fc3f1fbc292201e96995a016b4baa3e64"
+SRCREV = "31b5bec4e2e610d0140480202b665a7948c0d88f"
 
 do_install() {
     install -d ${D}${nonarch_base_libdir}/firmware/nxp
