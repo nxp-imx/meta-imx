@@ -28,12 +28,9 @@ RDEPENDS:${PN}-nxpaw693-sdio += "${PN}-nxp-common"
 #-----------------don't upstream, keep in imx ------------------------
 PACKAGES:remove = "\
     ${PN}-nxp8997-sdio \
+    ${PN}-nxpiw416-sdio \
 "
 RDEPENDS:${PN}-all-sdio:remove = "\
     ${PN}-nxp8997-sdio \
-"
-
-# IW612 replaces IW416 on imx8ulp from Q4 2026 onwards (YOCIMX-10440)
-RDEPENDS:${PN}-all-sdio:remove = "\
     ${PN}-nxpiw416-sdio \
 "
