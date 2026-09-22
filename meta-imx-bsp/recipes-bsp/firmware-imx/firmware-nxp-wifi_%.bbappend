@@ -34,6 +34,6 @@ RDEPENDS:${PN}-all-sdio:remove = "\
 "
 
 # IW612 replaces IW416 on imx8ulp from Q4 2026 onwards (YOCIMX-10440)
-RDEPENDS:${PN}-all-sdio:remove:mx8ulp-nxp-bsp = "\
+RDEPENDS:${PN}-all-sdio:remove = "\
     ${PN}-nxpiw416-sdio \
 "
