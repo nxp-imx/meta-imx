@@ -382,7 +382,8 @@ LTO = ""
 PV = "26.2.y.imx"
 
 SRC_URI = "${MESA_IMX_SRC};branch=${SRCBRANCH} \
-           file://rusticl.sh"
+           file://rusticl.sh \
+           file://imx-performance-default.conf"
 MESA_IMX_SRC ?= "git://github.com/nxp-imx/mesa-imx.git;protocol=https"
 SRCBRANCH = "panthor-26.2.y"
 S = "${UNPACKDIR}/${BP}"
@@ -420,6 +421,10 @@ do_install:append() {
             done
             cd -
         fi
+
+        # Install NXP i.MX platform-specific Mesa performance defaults.
+        install -d ${D}${datadir}/drirc.d
+        install -m 0644 ${UNPACKDIR}/imx-performance-default.conf ${D}${datadir}/drirc.d/
 
         # In single-driver mode (no Mali DDK), configure module loading for Panthor
         if [ "${IMX_MALI_DUAL_DRIVER}" != "1" ]; then
