@@ -8,7 +8,7 @@ DEPENDS = "smw el2go-agent-mbedtls"
 
 SRC_URI = "${EL2GO_AGENT_SRC};branch=${SRCBRANCH}"
 EL2GO_AGENT_SRC ?= "git://github.com/NXP/el2go-agent;protocol=https"
-SRCBRANCH = "master"
+SRCBRANCH = "master_bckup"
 SRCREV = "d8220e41295088b86758025e8b69fa382482e347"
 
 inherit cmake
