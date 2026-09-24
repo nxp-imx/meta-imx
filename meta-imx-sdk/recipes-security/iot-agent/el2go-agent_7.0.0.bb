@@ -6,12 +6,14 @@ LICENSE = "Apache-2.0"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=175792518e4ac015ab6696d16c4f607e"
 DEPENDS = "smw el2go-agent-mbedtls"
 
+PV .= "+git${SRCPV}"
+
 SRC_URI = "${EL2GO_AGENT_SRC};branch=${SRCBRANCH}"
 EL2GO_AGENT_SRC ?= "git://github.com/NXP/el2go-agent;protocol=https"
-SRCBRANCH = "master_bckup"
-SRCREV = "d8220e41295088b86758025e8b69fa382482e347"
+SRCBRANCH = "master"
+SRCREV = "${AUTOREV}"
 
-inherit cmake
+inherit cmake pkgconfig
 
 CFLAGS[unexport] = "1"
 CPPFLAGS[unexport] = "1"
@@ -21,15 +23,21 @@ LD[unexport] = "1"
 ASNEEDED = ""
 
 EXTRA_OECMAKE = " \
-    -DSSS_HAVE_HOSTCRYPTO_MBEDTLS=ON \
-    -DNXP_IOT_AGENT_HAVE_PSA_IMPL_SMW=ON \
-    -DSSS_HAVE_MBEDTLS_ALT_PSA=ON \
-    -DSSS_HAVE_HOST_LINUX_LIKE=ON \
     -DCMAKE_SYSROOT=${STAGING_DIR_HOST} \
-    -DMbedTLS_DIR=${STAGING_DIR_HOST}/usr/local/el2go/${baselib}/cmake/MbedTLS \
-    -DNXP_SMW_DIR=${STAGING_LIBDIR}/cmake"
+    -DNXP_SMW_DIR=${STAGING_LIBDIR}/cmake \
+    -DVERBOSE=1 \
+    -DBUILD_TESTING=ON \
+"
 
-CFLAGS:append = " -DMBEDTLS_SSL_MAX_CONTENT_LEN=4096"
-CFLAGS:append = " -DMBEDTLS_USE_PSA_CRYPTO"
+PKG_CONFIG_PATH:prepend = "${STAGING_DIR_HOST}/usr/local/el2go/lib/pkgconfig:"
+
+CFLAGS:append = " -DMBEDTLS_SSL_MAX_CONTENT_LEN=4096 -DMBEDTLS_USE_PSA_CRYPTO"
+
+OECMAKE_TARGET_COMPILE += "build_tests"
+OECMAKE_TARGET_INSTALL += "install_tests"
+
+PACKAGES =+ "${PN}-tests"
+
+FILES:${PN}-tests = "${bindir}/*el2go*test* ${datadir}/el2go/*"
 
 COMPATIBLE_MACHINE = "(imx-nxp-bsp)"
