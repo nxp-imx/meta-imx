@@ -1,4 +1,4 @@
-# Copyright 2025, 2026 NXP
+# Copyright 2025-2026 NXP
 
 SUMMARY = "NXP i.MX EdgeLock 2GO OEM provisioning application"
 DESCRIPTION = "NXP i.MX EdgeLock 2GO OEM provisioning application"
@@ -12,9 +12,9 @@ SRC_URI = "${PROVAPP_SRC};branch=${SRCBRANCH};name=oem-prov-app"
 PROVAPP_SRC ?= "git://github.com/nxp-imx/oem-prov-app.git;protocol=https"
 SRCBRANCH = "master"
 
-PV = "2.3+git${SRCPV}"
+PV = "2.4+git${SRCPV}"
 
-SRCREV = "7365739d1c3fa4cf2435461b6f365ca6cae0dcba"
+SRCREV = "${AUTOREV}"
 
 inherit cmake pkgconfig
 
@@ -25,7 +25,7 @@ LD[unexport] = "1"
 
 EXTRA_OECMAKE = " \
     -DNXP_SMW_DIR=${STAGING_DIR_HOST}${libdir}/cmake \
-    -Del2go_agent_DIR=${STAGING_DIR_HOST}${libdir}/cmake/el2go-agent \
+    -Del2go_rtp_DIR=${STAGING_DIR_HOST}${libdir}/cmake/el2go-agent/el2go_rtp/ \
     -DVERBOSE=2"
 
 COMPATIBLE_MACHINE = "(imx-nxp-bsp)"
