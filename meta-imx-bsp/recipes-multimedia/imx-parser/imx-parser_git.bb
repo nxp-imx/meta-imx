@@ -10,5 +10,5 @@ PV = "4.11.2+git"
 SRCBRANCH = "master"
 IMXPARSER_SRC ?= "git://github.com/nxp-imx/imx-parser;protocol=https"
 SRC_URI = "${IMXPARSER_SRC};branch=${SRCBRANCH}"
-SRCREV = "58f17f7e228bde95036782ca65d0d3574c9b8497"
+SRCREV = "8ee98c4cfe730cbea8f8c5b43a7a89df3cfe13cc"
 
