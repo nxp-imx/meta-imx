@@ -11,7 +11,7 @@ PV .= "+git${SRCPV}"
 SRC_URI = "${EL2GO_AGENT_SRC};branch=${SRCBRANCH}"
 EL2GO_AGENT_SRC ?= "git://github.com/NXP/el2go-agent;protocol=https"
 SRCBRANCH = "master"
-SRCREV = "${AUTOREV}"
+SRCREV = "e409a898035cec30a97a398a4130bdf6c50c131d"
 
 inherit cmake pkgconfig
 
