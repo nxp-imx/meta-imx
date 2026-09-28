@@ -14,7 +14,7 @@ SRCBRANCH = "master"
 
 PV = "2.4+git${SRCPV}"
 
-SRCREV = "32579c1961bec417ad77ca77e7d887dd2dcf0f87"
+SRCREV = "f7a5fb6367de2c09e45eb812ace8ef4aff399432"
 
 inherit cmake pkgconfig
 
