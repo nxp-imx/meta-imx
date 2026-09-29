@@ -117,7 +117,7 @@ SRC_URI:prepend = "${GST1.0-PLUGINS-BASE_SRC};branch=${SRCBRANCH} "
 
 GST1.0-PLUGINS-BASE_SRC ?= "git://github.com/nxp-imx/gst-plugins-base.git;protocol=https"
 SRCBRANCH = "imx-1.28.7"
-SRCREV = "376ed4f14b7570912550951e911883fdcb0b32c8" 
+SRCREV = "d6964a441067d3adc44aaeea8194f0ad8b82d31d"
 
 inherit use-imx-headers
 
