@@ -29,7 +29,7 @@ EXTRA_OECMAKE = " \
     -DBUILD_TESTING=ON \
 "
 
-PKG_CONFIG_PATH:prepend = "${STAGING_DIR_HOST}/usr/local/el2go/lib/pkgconfig:"
+PKG_CONFIG_PATH:prepend = "${STAGING_DIR_HOST}/usr/local/el2go/${baselib}/pkgconfig:"
 
 CFLAGS:append = " -DMBEDTLS_SSL_MAX_CONTENT_LEN=4096 -DMBEDTLS_USE_PSA_CRYPTO"
 
