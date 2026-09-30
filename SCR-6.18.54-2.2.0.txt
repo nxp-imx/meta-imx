@@ -317,7 +317,7 @@ Description and comments:    Client for Wi-Fi Protected Access (WPA)
 Release Location:            Mirror
 --------------------------------------------
 
-Package:                     sof-zephyr-2.15.11-fa5b8ea
+Package:                     sof-zephyr-2.15.11-d6cfeaf
 Version:                     2.15.11
 Outgoing License:            Apache-2.0 
 License File:                LICENSE
@@ -331,7 +331,7 @@ Origin:                      NXP (BSD-3-clause)
 
 --------------------------------------------
 
-Package:                     zephyr-demo-imx-4.5-6607bdd
+Package:                     zephyr-demo-imx-4.5-f0bdf59
 Version:                     4.5
 Outgoing License:            Apache-2.0 
 License File:                LICENSE
