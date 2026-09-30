@@ -29,10 +29,10 @@ SRCREV = "b7ac96286d48465ca30be7b3b5e0712667e5a393"
 #
 # LINUX_VERSION define should match to the kernel version referenced by SRC_URI and
 # should be updated once patchlevel is merged.
-LINUX_VERSION = "6.18.37"
+LINUX_VERSION = "6.18.54"
 # FIXME: Drop this line once LINUX_VERSION is stable and set correctly
 KERNEL_VERSION_SANITY_SKIP = "1"
-LOCALVERSION = "-2.1.0"
+LOCALVERSION = "-2.2.0"
 
 KBUILD_DEFCONFIG:mx6-generic-bsp = "imx_v7_defconfig"
 KBUILD_DEFCONFIG:mx7-generic-bsp = "imx_v7_defconfig"
