@@ -1,4 +1,4 @@
-# Copyright 2020,2025 NXP
+# Copyright 2020,2025-2026 NXP
 # Released under the MIT license (see COPYING.MIT for the terms)
 
 SUMMARY = "Kernel test tools for Linux"
@@ -29,6 +29,14 @@ KERNEL_TOOLS_SRC:append = " \
 EXTRA_OEMAKE:append = ' \
     VSOCK_INSTALL_PATH="${D}${bindir}" \
 '
+
+do_configure:append() {
+    # Remove local stubs that chain into unexported internal kernel headers.
+    # tools/virtio resolves these from tools/include/uapi/ instead, which
+    # contains only user-space ABI definitions safe for cross-compilation.
+    rm -f ${S}/tools/virtio/linux/virtio_config.h
+    rm -f ${S}/tools/virtio/linux/virtio_ring.h
+}
 
 do_compile() {
     unset CFLAGS
