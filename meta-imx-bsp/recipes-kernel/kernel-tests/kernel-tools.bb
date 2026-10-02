@@ -37,9 +37,6 @@ do_compile() {
         oe_runmake -C ${S}/tools/testing/vsock
     fi
     if [ ${@bb.utils.filter('PACKAGECONFIG', 'virtio', d)} = "virtio" ]; then
-        # Use the headers under virtio/uapi/linux
-        rm -f ${S}/tools/virtio/linux/virtio_config.h
-        rm -f ${S}/tools/virtio/linux/virtio_ring.h
         oe_runmake -C ${S}/tools/virtio  virtio-ivshmem-console virtio-ivshmem-block
     fi
 }
