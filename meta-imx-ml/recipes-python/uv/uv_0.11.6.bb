@@ -19,21 +19,9 @@ inherit cargo pkgconfig
 
 require uv-crates.inc
 
-do_compile() {
-    export OPENSSL_DIR="${STAGING_DIR_TARGET}${prefix}"
-    export OPENSSL_LIB_DIR="${STAGING_DIR_TARGET}${libdir}"
-    export OPENSSL_INCLUDE_DIR="${STAGING_DIR_TARGET}${includedir}"
-
-    cd ${S}
-    oe_cargo_build --target ${RUST_TARGET_SYS}
-}
-
-do_install() {
-    install -d ${D}${bindir}
-    install -m 0755 ${B}/target/${RUST_TARGET_SYS}/release/uv ${D}${bindir}
-    install -m 0755 ${B}/target/${RUST_TARGET_SYS}/release/uvx ${D}${bindir}
-}
+export OPENSSL_DIR = "${STAGING_DIR_HOST}${prefix}"
+export OPENSSL_LIB_DIR = "${STAGING_LIBDIR}"
+export OPENSSL_INCLUDE_DIR = "${STAGING_INCDIR}"
 
 RDEPENDS:${PN} += "python3-core"
 INSANE_SKIP:${PN} += "already-stripped"
-
