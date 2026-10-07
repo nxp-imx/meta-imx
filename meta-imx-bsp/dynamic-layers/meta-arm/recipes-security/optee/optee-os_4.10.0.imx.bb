@@ -1,4 +1,4 @@
 require optee-os-imx.inc
 
 SRCBRANCH = "lf_4.10.y"
-SRCREV = "88ffad8e4a84c14f2faaa72191483704c82f6f95"
+SRCREV = "0df54cd12c396dadb8032f35115d80336b83694a"
