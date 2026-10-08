@@ -10,8 +10,3 @@ SRC_URI += "\
     file://0007-LF-18747-cl-store-hi16-generic-fix-incompatible-poin.patch"
 
 SRC_URI:remove = "file://0002-cl-Add-mutually-exclusive-memory-flags-for-CL_MEM_KE.patch"
-
-PACKAGECONFIG_REMOVE:imxgpu:mx6-nxp-bsp:append = " opencl"
-PACKAGECONFIG_REMOVE:imxgpu:mx7-nxp-bsp:append = " opencl"
-
-CFLAGS:append:imxviv = " -Wno-error=int-conversion -Wno-error=incompatible-pointer-types"
