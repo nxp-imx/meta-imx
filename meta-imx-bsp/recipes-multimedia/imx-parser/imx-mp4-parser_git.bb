@@ -12,5 +12,5 @@ DEPENDS = "imx-parser"
 SRCBRANCH = "master"
 IMXMP4PARSER_SRC ?= "git://github.com/nxp-imx/imx-mp4-parser.git;protocol=https"
 SRC_URI = "${IMXMP4PARSER_SRC};branch=${SRCBRANCH}"
-SRCREV = "c562e6ce33813fd7e7a799ffe0381470a08b3b75"
+SRCREV = "ceb52a412fe21068e14a023ca9df54c09a1556fe"
 
