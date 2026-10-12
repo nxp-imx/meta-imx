@@ -10,21 +10,19 @@ DEPENDS = "python3-pcpp-native"
 PV .= "+git"
 
 SRC_URI = "\
-	git://github.com/lvgl/lv_port_linux.git;protocol=https;branch=release/v9.5;name=demo \
-	git://github.com/nxp-mcuxpresso/lvgl.git;protocol=https;branch=release/nxp-v9.5.0;name=lvgl;subdir=${S}/lvgl \
-	file://0001-feat-cmake-Fix-multilib-install.patch \
-	file://0001-fix-Use-LV_USE_DEMO_WIDGETS-properly-in-main.c.patch \
-	file://0001-Fix-dmabuf-protocol-generation-condition.patch"
+	git://github.com/lvgl/lv_port_linux.git;protocol=https;branch=release/v9.6;name=demo \
+	git://github.com/lvgl/lvgl.git;protocol=https;branch=release/v9.6;name=lvgl;subdir=${S}/lvgl \
+	file://0001-feat-cmake-Fix-multilib-install.patch"
 
-SRCREV_demo = "916b91e130aabe2df3e04611ec6de7da283f98d5"
-SRCREV_lvgl = "99c4ec0869b38211dc165d1629a231b338124316"
+SRCREV_demo = "cec647380e0bfac04cc1729a4f6b776f9b27ae7a"
+SRCREV_lvgl = "8df3de9c4c5e45ad7b0fef5adc2fa6eaa5d21579"
 SRCREV_FORMAT = "demo_lvgl"
 
 inherit cmake pkgconfig
 
 require lv-conf.inc
 
-PACKAGECONFIG ?= "g2d wayland"
+PACKAGECONFIG ?= "g2d sdl wayland"
 
 export SDKTARGETSYSROOT = "${STAGING_DIR_NATIVE}"
 
