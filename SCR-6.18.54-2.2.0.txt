@@ -99,8 +99,8 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
 
 --------------------------------------------
 
-Package:                     firmware-imx-8.33-7ce4783.bin
-Version:                     8.33
+Package:                     firmware-imx-8.34-f0dc862.bin
+Version:                     8.34
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                COPYING
 Package Category:            BSP
@@ -135,8 +135,8 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
 
 --------------------------------------------
 
-Package:                     firmware-ele-imx-2.0.7-0265375.bin
-Version:                     2.0.7
+Package:                     firmware-ele-imx-3.0.0-490e5ce.bin
+Version:                     3.0.0
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                COPYING
 Package Category:            BSP
@@ -317,7 +317,7 @@ Description and comments:    Client for Wi-Fi Protected Access (WPA)
 Release Location:            Mirror
 --------------------------------------------
 
-Package:                     sof-zephyr-2.15.11-a56351b
+Package:                     sof-zephyr-2.15.11-0649655
 Version:                     2.15.11
 Outgoing License:            Apache-2.0 
 License File:                LICENSE
@@ -331,7 +331,7 @@ Origin:                      NXP (BSD-3-clause)
 
 --------------------------------------------
 
-Package:                     zephyr-demo-imx-4.5-e35b686
+Package:                     zephyr-demo-imx-4.5-a8cdae5
 Version:                     4.5
 Outgoing License:            Apache-2.0 
 License File:                LICENSE
@@ -1764,7 +1764,7 @@ Origin:                      NXP (LA_OPT_Online Code Hosting NXP_Software_Licens
 
 --------------------------------------------
 
-Package:                     imx-nxp-ara2-3.0-332e7a3.bin
+Package:                     imx-nxp-ara2-3.0-f0e5c95.bin
 Version:                     3.0
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                COPYING
