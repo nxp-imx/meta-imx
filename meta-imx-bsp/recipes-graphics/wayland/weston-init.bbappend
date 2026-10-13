@@ -36,3 +36,10 @@ do_install:append:mx7-nxp-bsp() {
     # Don't start weston if no display hardware is available
     insert_line_after "^\[Unit\]" "ConditionPathExists=/dev/fb0" ${D}${systemd_system_unitdir}/weston.service
 }
+
+do_install:append:mx91-nxp-bsp() {
+    # i.MX91 has no hardware GPU, so the GL renderer falls back to Mesa
+    # softpipe (software OpenGL on the CPU), which causes high CPU usage and
+    # poor UI responsiveness. Default to the Pixman renderer instead.
+    insert_line_after "^\[core\]" "renderer=pixman" ${D}${sysconfdir}/xdg/weston/weston.ini
+}
