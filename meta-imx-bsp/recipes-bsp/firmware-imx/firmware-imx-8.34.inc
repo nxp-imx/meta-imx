@@ -8,8 +8,8 @@ LIC_FILES_CHKSUM = "file://COPYING;md5=ef4f968b9dae8ba406390cd617c2301d"
 # Note: This .inc file is used from differently named recipes, so the package
 # name must be hard-coded, i.e., ${BPN} cannot be used.
 SRC_URI = "${FSL_MIRROR}/firmware-imx-${PV}-${IMX_SRCREV_ABBREV}.bin;fsl-eula=true"
-IMX_SRCREV_ABBREV = "f0dc862"
-SRC_URI[sha256sum] = "8ec0cb6e79971bcee471e5145da239f1597d7b5215efd86fd49e5666538a89e8"
+IMX_SRCREV_ABBREV = "05ed8c0"
+SRC_URI[sha256sum] = "3200d9d6d6272eae355ef536b7332edb4f9e4ba2e45fe18972f3a938393f9c02"
 
 S = "${UNPACKDIR}/firmware-imx-${PV}-${IMX_SRCREV_ABBREV}"
 
