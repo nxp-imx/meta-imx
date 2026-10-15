@@ -12,7 +12,7 @@ LINUX_IMX_SRC ?= "git://github.com/nxp-imx/linux-imx.git;protocol=https;branch=$
 SRCBRANCH = "lf-6.18.y"
 LOCALVERSION = "-lts-${SRCBRANCH}"
 KBRANCH = "${SRCBRANCH}"
-SRCREV = "b0eb941cabdc1b369f3e09a74f51ffd6d916d20f"
+SRCREV = "95e13bf0a1f1c1332f0bb2db544def9f4be92f8a"
 
 
 do_configure[noexec] = "1"
