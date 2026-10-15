@@ -10,7 +10,7 @@ PV = "2.6.0+git"
 SRC_URI = "${GPU_G2D_SAMPLES_SRC};branch=${SRCBRANCH}"
 GPU_G2D_SAMPLES_SRC ?= "git://github.com/nxp-imx/g2d-samples.git;protocol=https"
 SRCBRANCH = "master"
-SRCREV = "7559eb364d7a9d92538d23dd9aa636212db63ff9"
+SRCREV = "76f14dac83f1dcb45dffd7d1d38a6e984caf5282"
 
 
 inherit pkgconfig
