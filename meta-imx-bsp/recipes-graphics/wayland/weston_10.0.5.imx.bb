@@ -167,6 +167,8 @@ SRC_URI += "file://0001-Revert-protocol-no-found-wayland-scanner-with-Yocto-.pat
 SRCBRANCH = "weston-imx-10.0.5"
 SRCREV = "7380bf8cfc01a9f7179b5687378467bdb5d1f4df"
 
+inherit use-imx-wayland-protocols
+
 # Disable OpenGL for parts with GPU support for 2D but not 3D
 REQUIRED_DISTRO_FEATURES          = "opengl"
 REQUIRED_DISTRO_FEATURES:imxgpu2d = ""

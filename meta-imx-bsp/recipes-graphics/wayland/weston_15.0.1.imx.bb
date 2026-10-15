@@ -172,6 +172,8 @@ WESTON_SRC ?= "git://github.com/nxp-imx/weston-imx.git;protocol=https"
 SRCBRANCH = "weston-imx-15.0.1"
 SRCREV = "bfd5abc894b10bc0941024ca5b9254d95a0628ae"
 
+inherit use-imx-wayland-protocols
+
 SRC_URI:remove = " \
     file://0001-vulkan-renderer-guard-surface-output-creation-with-b.patch \
     file://0001-gl-shaders-Remove-asserts-relying-on-shader-compiler.patch \

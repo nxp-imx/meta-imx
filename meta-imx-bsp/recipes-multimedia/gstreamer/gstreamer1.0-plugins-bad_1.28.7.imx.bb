@@ -188,7 +188,7 @@ GST1.0-PLUGINS-BAD_SRC ?= "git://github.com/nxp-imx/gst-plugins-bad.git;protocol
 SRCBRANCH = "imx-1.28.7"
 SRCREV = "2339dcc106cbaa8abe4828952149f6c33b704024" 
 
-inherit use-imx-headers
+inherit use-imx-headers use-imx-wayland-protocols
 
 PACKAGE_ARCH:imxpxp = "${MACHINE_SOCARCH}"
 PACKAGE_ARCH:mx8-nxp-bsp = "${MACHINE_SOCARCH}"
