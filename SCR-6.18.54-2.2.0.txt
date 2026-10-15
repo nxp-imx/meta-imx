@@ -282,7 +282,7 @@ Origin:                      NXP (GPL-2.0)
 
 --------------------------------------------
 
-Package:                     hostapd-2.11-5a91f311
+Package:                     hostapd-2.11-fe03c932
 Version:                     2.11
 Outgoing License:            BSD-3-Clause 
 License File:                COPYING
@@ -307,7 +307,7 @@ Origin:                    NXP (proprietary)
 
 --------------------------------------------
 
-Package:                     wpa_supplicant-2.11-5a91f311
+Package:                     wpa_supplicant-2.11-fe03c932
 Version:                     2.11
 Outgoing License:            BSD-3-Clause 
 License File:                COPYING
@@ -317,7 +317,7 @@ Description and comments:    Client for Wi-Fi Protected Access (WPA)
 Release Location:            Mirror
 --------------------------------------------
 
-Package:                     sof-zephyr-2.15.11-9385a89
+Package:                     sof-zephyr-2.15.11-2d2476f
 Version:                     2.15.11
 Outgoing License:            Apache-2.0 
 License File:                LICENSE
@@ -331,7 +331,7 @@ Origin:                      NXP (BSD-3-clause)
 
 --------------------------------------------
 
-Package:                     zephyr-demo-imx-4.5-02a337c
+Package:                     zephyr-demo-imx-4.5-3c410f0
 Version:                     4.5
 Outgoing License:            Apache-2.0 
 License File:                LICENSE
@@ -841,7 +841,7 @@ Origin:                      NXP (MIT)
 --------------------------------------------
 
 Package:                     gtec-demo-framework.git
-Version:                     6.5.2
+Version:                     6.5.3
 Outgoing License:            BSD-3-Clause 
 License File:                License.md
 Package Category:            Graphics
