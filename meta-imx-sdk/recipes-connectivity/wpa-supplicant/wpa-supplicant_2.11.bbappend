@@ -9,8 +9,8 @@ SRC_URI:remove = "file://0002-defconfig-Update-Opportunistic-Wireless-Encryption
                   file://0004-defconfig-Uncomment-CONFIG_IEEE80211BE-y.patch"
 
 SRC_URI:append:imx-nxp-bsp = " ${FSL_MIRROR}/wpa_supplicant-${PV}-${IMX_SRCREV_ABBREV}.tar.gz"
-IMX_SRCREV_ABBREV = "5a91f311"
-SRC_URI[sha256sum] = "124adb28bc96d94850a9eeb1c325a44acfccd33364f680aeaecc497503e8fa78"
+IMX_SRCREV_ABBREV = "fe03c932"
+SRC_URI[sha256sum] = "169d08ad4461d2879b5cde69a48f7b3b96bf9566874fea49944df8a08493ca0d"
 
 S = "${UNPACKDIR}/wpa_supplicant-${PV}-${IMX_SRCREV_ABBREV}"
 
