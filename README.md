@@ -102,6 +102,41 @@ distros to highlight those.
 | 6-9              | fsl-imx-wayland  | Weston desktop on Wayland backend, includes framebuffer support              |
 | 6-9              | fsl-imx-xwayland | Weston desktop on Wayland backend, includes framebuffer and XWayland support |
 
+#### Hypervisor Support (XEN and Jailhouse)
+
+XEN and Jailhouse hypervisor support can be enabled during build setup for i.MX 8M and i.MX 9 series machines by setting environment variables before sourcing the setup script.
+
+| Hypervisor  | Supported Machines         | Environment Variable    |
+|-------------|----------------------------|-------------------------|
+| Jailhouse   | i.MX 8M, i.MX 9 series     | `ENABLE_JAILHOUSE=1`    |
+| XEN         | i.MX 95, i.MX 943, i.MX 952 | `ENABLE_XEN=1`         |
+
+**Enable Jailhouse on i.MX 8M:**
+```
+$ ENABLE_JAILHOUSE=1 MACHINE=imx8mp-lpddr4-evk DISTRO=fsl-imx-xwayland source ./imx-setup-release.sh -b build
+```
+
+**Enable Jailhouse on i.MX 9:**
+```
+$ ENABLE_JAILHOUSE=1 MACHINE=imx93-11x11-lpddr4x-evk DISTRO=fsl-imx-xwayland source ./imx-setup-release.sh -b build
+```
+
+**Enable XEN on i.MX 95:**
+```
+$ ENABLE_XEN=1 MACHINE=imx95-19x19-lpddr5-evk DISTRO=fsl-imx-xwayland source ./imx-setup-release.sh -b build
+```
+
+**Enable both XEN and Jailhouse on i.MX 95:**
+```
+$ ENABLE_XEN=1 ENABLE_JAILHOUSE=1 MACHINE=imx95-19x19-lpddr5-evk DISTRO=fsl-imx-xwayland source ./imx-setup-release.sh -b build
+```
+or
+```
+$ MACHINE=imx95-19x19-lpddr5-evk DISTRO=fsl-imx-xwayland source ./imx-setup-release.sh -b build -f
+```
+
+When enabled, the corresponding `DISTRO_FEATURES` (`xen` or `jailhouse`) are appended to `local.conf` via build configuration fragments located in `meta-imx-sdk/conf/fragments/imx/`. The `meta-virtualization` layer (included by default) provides the required recipes.
+
 #### Setup for an existing build folder
 
 In order to configure a Linux shell for building in an existing build folder:

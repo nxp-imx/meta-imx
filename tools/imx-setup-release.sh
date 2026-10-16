@@ -37,6 +37,10 @@ usage()
     echo ""
     echo "Optional parameters:"
     echo "  -b BUILD_DIR    Specify build directory (default: 'build')"
+    echo "  -f              Enable all optional features (xen, jailhouse) for supported machines"
+    echo "                  Individual features can also be set via env vars:"
+    echo "                    ENABLE_XEN=1       - Enable XEN (imx95/943/952 only)"
+    echo "                    ENABLE_JAILHOUSE=1 - Enable Jailhouse (imx8m/imx9)"
     echo "  -h              Display this help message"
     echo ""
     echo "Supported machines:"
@@ -64,6 +68,7 @@ clean_up()
     unset fsl_setup_help fsl_setup_error fsl_setup_flag
     unset usage clean_up
     unset ARM_DIR META_FSL_BSP_RELEASE
+    unset ENABLE_ALL_FEATURES ENABLE_XEN ENABLE_JAILHOUSE
     exit_message clean_up
 }
 
@@ -71,11 +76,13 @@ clean_up()
 OLD_OPTIND=$OPTIND
 unset FSLDISTRO
 
-while getopts "k:r:t:b:e:gh" fsl_setup_flag
+while getopts "k:r:t:b:e:fgh" fsl_setup_flag
 do
     case $fsl_setup_flag in
         b) BUILD_DIR="$OPTARG";
            echo -e "\n Build directory is " $BUILD_DIR
+           ;;
+        f) ENABLE_ALL_FEATURES='true';
            ;;
         h) fsl_setup_help='true';
            ;;
@@ -197,6 +204,31 @@ echo -e "\n====================================== Important Note ===============
 echo "This setup is optimized for NXP development boards and is not appropriate for production boards."
 
 bitbake-config-build enable-fragment core/yocto/root-login-with-empty-password
+
+# Enable hypervisor fragments based on machine family and opt-in env vars.
+# Use -f flag or set individual env vars: ENABLE_XEN=1, ENABLE_JAILHOUSE=1
+if [ "${ENABLE_ALL_FEATURES}" = "true" ]; then
+    ENABLE_XEN=1
+    ENABLE_JAILHOUSE=1
+fi
+case $MACHINE in
+imx95*|imx943*|imx952*)
+    if [ "${ENABLE_XEN}" = "1" ]; then
+        echo "INFO: Enabling XEN fragment for $MACHINE"
+        bitbake-config-build enable-fragment fsl-sdk-release/imx/xen
+    fi
+    if [ "${ENABLE_JAILHOUSE}" = "1" ]; then
+        echo "INFO: Enabling Jailhouse fragment for $MACHINE"
+        bitbake-config-build enable-fragment fsl-sdk-release/imx/jailhouse
+    fi
+    ;;
+imx8m*|imx9*)
+    if [ "${ENABLE_JAILHOUSE}" = "1" ]; then
+        echo "INFO: Enabling Jailhouse fragment for $MACHINE"
+        bitbake-config-build enable-fragment fsl-sdk-release/imx/jailhouse
+    fi
+    ;;
+esac
 
 echo -e "================================================================================================\n"
 
