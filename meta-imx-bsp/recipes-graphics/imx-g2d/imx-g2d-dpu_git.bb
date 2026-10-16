@@ -9,8 +9,8 @@ PROVIDES += "virtual/libg2d"
 
 PV = "2.6.0+git"
 
-SRC_URI = "${IMX_DPU_G2D_SRC};branch=${SRCBRANCH}"
-IMX_DPU_G2D_SRC ?= "git://github.com/nxp-imx/imx-dpu-g2d.git;protocol=https"
+SRC_URI = "${IMX_G2D_DPU_SRC};branch=${SRCBRANCH}"
+IMX_G2D_DPU_SRC ?= "git://github.com/nxp-imx/imx-dpu-g2d.git;protocol=https"
 SRCBRANCH = "master"
 SRCREV = "e8a78bd442d448b8c247f7d5c42084743b5b57fa"
 

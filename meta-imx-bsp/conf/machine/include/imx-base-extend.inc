@@ -37,7 +37,7 @@ MACHINEOVERRIDES_EXTENDER:mx943:use-nxp-bsp  = "imx-generic-bsp:imx-nxp-bsp:imxd
 MACHINE_SOCARCH_SUFFIX:mx943-nxp-bsp = "-mx943"
 IMX_EXTRA_FIRMWARE:mx943-nxp-bsp = "imx-boot-firmware-files firmware-ele-imx virtual/imx-system-manager virtual/imx-oei"
 SECO_FIRMWARE_NAME:mx943-nxp-bsp ?= "mx94a1-ahab-container.img"
-PREFERRED_PROVIDER_virtual/libg2d:mx943-nxp-bsp ?= "imx-pxp-g2d"
+PREFERRED_PROVIDER_virtual/libg2d:mx943-nxp-bsp ?= "imx-g2d-pxp"
 
 # Update i.MX 95
 IMX_SOC_REV:mx95-generic-bsp ?= "B0"

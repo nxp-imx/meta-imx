@@ -10,8 +10,8 @@ PROVIDES += "virtual/libg2d"
 
 PV = "2.6.0+git"
 
-SRC_URI = "${IMX_PXP_G2D_SRC};branch=${SRCBRANCH}"
-IMX_PXP_G2D_SRC ?= "git://github.com/nxp-imx/imx-g2d-pxp.git;protocol=https"
+SRC_URI = "${IMX_G2D_PXP_SRC};branch=${SRCBRANCH}"
+IMX_G2D_PXP_SRC ?= "git://github.com/nxp-imx/imx-g2d-pxp.git;protocol=https"
 SRCBRANCH = "master"
 SRCREV = "93218ee1c6cca174b00dcf228f11f174679cb788"
 
