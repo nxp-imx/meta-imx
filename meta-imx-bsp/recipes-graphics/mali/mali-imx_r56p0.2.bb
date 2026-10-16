@@ -3,8 +3,8 @@ require mali-imx-overrides.inc
 LICENSE = "Proprietary"
 LIC_FILES_CHKSUM = "file://COPYING;md5=ef4f968b9dae8ba406390cd617c2301d"
 
-SRC_URI[sha256sum] = "112d30ff10d8668c5e721f9f4dcad6e621af62aee74322072aa3923089ad1f1c"
-IMX_SRCREV_ABBREV = "18cb429"
+SRC_URI[sha256sum] = "9d191a0df1920fbe5afcc995bc64fed96e125be8fa9bba91a624bc74c1ee5c9a"
+IMX_SRCREV_ABBREV = "8fa09e3"
 
 inherit fsl-eula2-unpack2 fsl-eula-recent
 
