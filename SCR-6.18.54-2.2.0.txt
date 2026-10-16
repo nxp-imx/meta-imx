@@ -317,7 +317,7 @@ Description and comments:    Client for Wi-Fi Protected Access (WPA)
 Release Location:            Mirror
 --------------------------------------------
 
-Package:                     sof-zephyr-2.15.11-2d2476f
+Package:                     sof-zephyr-2.15.11-637c056
 Version:                     2.15.11
 Outgoing License:            Apache-2.0 
 License File:                LICENSE
@@ -331,7 +331,7 @@ Origin:                      NXP (BSD-3-clause)
 
 --------------------------------------------
 
-Package:                     zephyr-demo-imx-4.5-3c410f0
+Package:                     zephyr-demo-imx-4.5-a06858b
 Version:                     4.5
 Outgoing License:            Apache-2.0 
 License File:                LICENSE
@@ -373,7 +373,7 @@ Origin:                      NXP (GPL-2.0)
 --------------------------------------------
 
 Package:                     imx-optee-client.git
-Version:                     4.10.0.imx
+Version:                     4.11.0.imx
 Outgoing License:            BSD-2-Clause 
 License File:                LICENSE
 Package Category:            BSP
@@ -386,7 +386,7 @@ Origin:                      NXP (BSD-2-Clause)
 --------------------------------------------
 
 Package:                     imx-optee-os.git
-Version:                     4.10.0.imx
+Version:                     4.11.0.imx
 Outgoing License:            BSD-2-Clause 
 License File:                LICENSE
 Package Category:            BSP
@@ -400,7 +400,7 @@ Origin:                      NXP (BSD-2-Clause)
 --------------------------------------------
 
 Package:                     imx-optee-test.git
-Version:                     4.10.0.imx
+Version:                     4.11.0.imx
 Outgoing License:            BSD-2-Clause (ta/) and GPL-2.0 (host/) 
 License File:                LICENSE.md
 Package Category:            BSP
@@ -808,8 +808,8 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
 
 --------------------------------------------
 
-Package:                     mali-imx-r56p0.0-18cb429.bin
-Version:                     r56p0.0
+Package:                     mali-imx-r56p0.2-8fa09e3.bin
+Version:                     r56p0.2
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                COPYING
 Package Category:            Graphics
@@ -930,7 +930,7 @@ Origin:                      NXP (MIT)
 
 --------------------------------------------
 
-Package:                     imx-gpu-g2d.git
+Package:                     imx-g2d-gpu.git
 Version:                     2.6.0
 Outgoing License:            BSD-3-Clause 
 License File:                LICENSE
@@ -938,11 +938,9 @@ Package Category:            Graphics
 Type of Content:             source
 Description and comments:    G2D implementation using Vivante GPU
 Release Location:            https://github.com/nxp-imx/imx-gpu-g2d -b lf-6.18.54-2.2.0
-Origin:                      NXP (LA_OPT_NXP_Software_License)
-
 --------------------------------------------
 
-Package:                     imx-dpu-g2d.git
+Package:                     imx-g2d-dpu.git
 Version:                     2.6.0
 Outgoing License:            BSD-3-Clause 
 License File:                LICENSE.txt
@@ -950,8 +948,6 @@ Package Category:            Graphics
 Type of Content:             source
 Description and comments:    G2D implementation using DPU
 Release Location:            https://github.com/nxp-imx/imx-dpu-g2d -b lf-6.18.54-2.2.0
-Origin:                      NXP (LA_OPT_NXP_Software_License)
-
 --------------------------------------------
 
 Package:                     imx-g2d-pxp.git
