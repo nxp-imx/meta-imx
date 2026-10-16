@@ -32,7 +32,7 @@ EMPTY_MAIN_PACKAGES = \
 SRC_URI = "${GPU_SDK_SRC};branch=${SRCBRANCH}"
 GPU_SDK_SRC ?= "git://github.com/nxp-imx/gtec-demo-framework.git;protocol=https"
 SRCBRANCH = "6.5"
-SRCREV = "b1461852f6e2ebcdd8b431d62e432229aa1eff81" 
+SRCREV = "d050543411d375d0a5f4c0cb93da21d067df50d5"
 
 inherit pkgconfig
 
