@@ -25,7 +25,7 @@ SECTION = "libs"
 
 SRC_URI = "${MBEDTLS_SRC};branch=${SRCBRANCH} \
            file://run-ptest"
-MBEDTLS_SRC ?= "git://github.com/nxp-imx/${BPN}.git;protocol=https"
+MBEDTLS_SRC ?= "gitsm://github.com/nxp-imx/${BPN}.git;protocol=https"
 SRCBRANCH = "smw-3.6.x"
 SRCREV = "00d24c9c1a33cdd57b16cb2283bb3bd3fc61047f"
 
