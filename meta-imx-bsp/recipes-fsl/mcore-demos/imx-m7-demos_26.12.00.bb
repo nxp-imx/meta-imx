@@ -24,6 +24,6 @@ SRC_URI[imx937.sha256sum] = "9ace5daf6122f2b056da16009e30e7a9eca02ec993248dc86c4
 
 SRC_URI[imx95.sha256sum] = "31dc59acfcd2676172cfe8aa8c000f721435470bc7a4953190ec7c90f6876dd9"
 
-SRC_URI[imx952.sha256sum] = "e2aa93a55e8e5d00356c3c997d123effef5c1674ce6dc72fadbb4aa6735a9e4e"
+SRC_URI[imx952.sha256sum] = "a3548dd2f1597334026fae61d2d78e1fe310c18e5a9b5e2c4e3e48cdea48ace0"
 
 COMPATIBLE_MACHINE = "(mx8mn-nxp-bsp|mx8mnul-nxp-bsp|mx8mp-nxp-bsp|mx8mpul-nxp-bsp|mx937-generic-bsp|mx95-nxp-bsp|mx952-nxp-bsp)"
