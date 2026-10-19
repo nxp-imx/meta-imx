@@ -12,7 +12,7 @@ SRC_URI = "${LINUX_IMX_SRC};subpath=drivers/mxc/gpu-viv;destsuffix=${BB_GIT_DEFA
 LINUX_IMX_SRC ?= "git://github.com/nxp-imx/linux-imx.git;protocol=https;branch=${SRCBRANCH}"
 SRCBRANCH = "lf-6.18.y"
 LOCALVERSION = "-lts-next"
-SRCREV = "b862296a6c07e40d0219a8cc31e4c16574b626bb"
+SRCREV = "c3cdf5ee3e72cc16f7cc3c86dcb3b4e786ed8d48"
 
 inherit module
 
