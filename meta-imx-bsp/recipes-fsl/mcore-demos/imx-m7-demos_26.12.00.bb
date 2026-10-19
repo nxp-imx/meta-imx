@@ -18,7 +18,7 @@ LIC_FILES_CHKSUM:mx952-nxp-bsp = "file://COPYING;md5=ef4f968b9dae8ba406390cd617c
 SRC_URI[imx8mn.sha256sum] = "93fe9832d2dbf78f6c7c6066ab55f2d2fe90212f6733146e1ed398b79d0476c0"
 SRC_URI[imx8mnddr3l.sha256sum] = "7419769b5407fc036c9da93b091c5cf8e3ed5e022f8309c5c5eac9b9c92f2c0e"
 
-SRC_URI[imx8mp.sha256sum] = "ceeb458359b4b558f084f6197105007b940c60eb175bc5827ea92502bbbbc995"
+SRC_URI[imx8mp.sha256sum] = "6b6716eb27b07c37da39eaed0ac047dd1e85d3ffd7664bac2ccb17acf0432fba"
 
 SRC_URI[imx937.sha256sum] = "6dad84aaf3b05ef10244e69c1f7061c3f81336866dac465f1180f8ccb80112fc"
 
