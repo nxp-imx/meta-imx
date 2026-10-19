@@ -20,7 +20,7 @@ SRC_URI[imx8mnddr3l.sha256sum] = "7419769b5407fc036c9da93b091c5cf8e3ed5e022f8309
 
 SRC_URI[imx8mp.sha256sum] = "6b6716eb27b07c37da39eaed0ac047dd1e85d3ffd7664bac2ccb17acf0432fba"
 
-SRC_URI[imx937.sha256sum] = "6dad84aaf3b05ef10244e69c1f7061c3f81336866dac465f1180f8ccb80112fc"
+SRC_URI[imx937.sha256sum] = "9ace5daf6122f2b056da16009e30e7a9eca02ec993248dc86c45e5b63e8a65fe"
 
 SRC_URI[imx95.sha256sum] = "4fce1f91bb176467723841b99ec7d51d825d908720c7ae9f89fb9e839ece3fb8"
 
