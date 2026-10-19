@@ -3,7 +3,9 @@
 
 require imx-mcore-demos.inc
 
-LIC_FILES_CHKSUM = "file://COPYING;md5=ef4f968b9dae8ba406390cd617c2301d"
+LIC_FILES_CHKSUM:mx7ulp-nxp-bsp = "file://COPYING;md5=ef4f968b9dae8ba406390cd617c2301d"
+
+LIC_FILES_CHKSUM:mx8mq-nxp-bsp = "file://COPYING;md5=ef4f968b9dae8ba406390cd617c2301d"
 
 SRC_URI[imx7ulp.sha256sum] = "69ffe1fff83b099122811af60741d4800411d40645966ba40d3280b8621aa5f3"
 
