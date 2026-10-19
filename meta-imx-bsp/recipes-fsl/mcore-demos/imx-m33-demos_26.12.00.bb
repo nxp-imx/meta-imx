@@ -9,7 +9,7 @@ LIC_FILES_CHKSUM:mx93-nxp-bsp = "file://COPYING;md5=ef4f968b9dae8ba406390cd617c2
 
 SRC_URI[imx8ulp.sha256sum] = "30ade7cb05ebf1f37e66e00b3f55f2cd9e9a5461f05bd57b6dc774f7d69814da"
 
-SRC_URI[imx93.sha256sum] = "75fb88f746fcf30b8c371caad5ca8dd8ff5b99f8e2fef24ab8bf78e8d6fd218e"
+SRC_URI[imx93.sha256sum] = "a9141269d150c32a001ad94e998ace514d730683c2a02b697ac6c90525cca460"
 
 COMPATIBLE_MACHINE = "(mx8ulp-nxp-bsp|mx93-nxp-bsp)"
 
