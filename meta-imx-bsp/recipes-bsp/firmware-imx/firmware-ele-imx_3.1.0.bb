@@ -9,7 +9,7 @@ inherit fsl-eula-unpack use-imx-security-controller-firmware deploy
 
 SRC_URI = "${FSL_MIRROR}/${BP}-${IMX_SRCREV_ABBREV}.bin;fsl-eula=true"
 IMX_SRCREV_ABBREV = "80f635c"
-SRC_URI[sha256sum] = "0f6dce916e0752a849909be6fb1e1043b3351c187212250058b2e8eaa0d51a0d"
+SRC_URI[sha256sum] = "59d377bc8df1bf731af23a046fe9344f2fdde682d0218a79af056e774f86ecc6"
 
 S = "${UNPACKDIR}/${BP}-${IMX_SRCREV_ABBREV}"
 
