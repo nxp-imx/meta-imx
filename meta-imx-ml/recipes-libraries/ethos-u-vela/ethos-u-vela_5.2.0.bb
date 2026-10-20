@@ -8,7 +8,7 @@ DEPENDS = "flatbuffers python3-numpy python3-lxml python3-numpy-native"
 
 SRC_URI = "${VELA_SRC};branch=${SRCBRANCH}"
 VELA_SRC ?= "git://github.com/nxp-imx/ethos-u-vela.git;protocol=https"
-SRCBRANCH = "imx_5.2.0"
+SRCBRANCH = "imx_5.0.0"
 SRCREV = "dcdc6d9ca5b980ef9e65c4b7e63e8e0359eefc0f"
 
 inherit setuptools3
