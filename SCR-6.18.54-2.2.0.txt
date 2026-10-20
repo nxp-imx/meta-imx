@@ -99,7 +99,7 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
 
 --------------------------------------------
 
-Package:                     firmware-imx-8.34-05ed8c0.bin
+Package:                     firmware-imx-8.34-4b3a09c.bin
 Version:                     8.34
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                COPYING
@@ -135,8 +135,8 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
 
 --------------------------------------------
 
-Package:                     firmware-ele-imx-3.0.0-80f635c.bin
-Version:                     3.0.0
+Package:                     firmware-ele-imx-3.1.0-80f635c.bin
+Version:                     3.1.0
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                COPYING
 Package Category:            BSP
@@ -331,7 +331,7 @@ Origin:                      NXP (BSD-3-clause)
 
 --------------------------------------------
 
-Package:                     zephyr-demo-imx-4.5-03b1ebc
+Package:                     zephyr-demo-imx-4.5-f78c4de
 Version:                     4.5
 Outgoing License:            Apache-2.0 
 License File:                LICENSE
@@ -1602,7 +1602,7 @@ Origin:                      NXP (BSD-3-Clause)
 --------------------------------------------
 
 Package:                     ethos-u-vela.git
-Version:                     5.0.0
+Version:                     5.2.0
 Outgoing License:            Apache-2.0 
 License File:                LICENSE.txt
 Package Category:            MachineLearning
@@ -1749,7 +1749,7 @@ Origin:                      Vivante Corporation (MIT)
 --------------------------------------------
 
 Package:                     eiq-aaf-connector.git
-Version:                     2.2
+Version:                     2.3
 Outgoing License:            LA_OPT_Online Code Hosting NXP_Software_License - v1.4 May 2025 
 License File:                LICENSE
 Package Category:            MachineLearning
