@@ -12,7 +12,8 @@ PV .= "+git"
 SRC_URI = "\
 	git://github.com/lvgl/lv_port_linux.git;protocol=https;branch=release/v9.6;name=demo \
 	git://github.com/lvgl/lvgl.git;protocol=https;branch=release/v9.6;name=lvgl;subdir=${S}/lvgl \
-	file://0001-feat-cmake-Fix-multilib-install.patch"
+	file://0001-feat-cmake-Fix-multilib-install.patch \
+	file://0002-cmake-Allow-external-config-path-to-override-default.patch"
 
 SRCREV_demo = "cec647380e0bfac04cc1729a4f6b776f9b27ae7a"
 SRCREV_lvgl = "8df3de9c4c5e45ad7b0fef5adc2fa6eaa5d21579"

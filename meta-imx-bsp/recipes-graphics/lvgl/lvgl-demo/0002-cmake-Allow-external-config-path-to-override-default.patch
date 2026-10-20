@@ -1,0 +1,41 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: NXP <nxp@nxp.com>
+Date: Mon, 01 Jan 2024 00:00:00 +0000
+Subject: [PATCH] cmake: Also check lvgl/.config as dotconfig location
+
+When LVGL is used as a git submodule in a lvgl/ subdirectory, external
+kconfig tooling (e.g. kconfiglib via Yocto) naturally writes the resolved
+.config next to the lvgl Kconfig tree, i.e. at lvgl/.config.  The existing
+code only checked the top-level project directory for .config, so the
+resolved config was never found and the build fell back to
+configs/get_started.defconfig.
+
+Check lvgl/.config first so that an externally resolved config placed
+there is picked up without requiring any copy step in the build system.
+
+Upstream-Status: Pending
+AI-Generated: vero/claude-sonnet-4.6
+Signed-off-by: Tom Hochstein <tom.hochstein@nxp.com>
+---
+ CMakeLists.txt | 9 +++++++--
+ 1 file changed, 7 insertions(+), 2 deletions(-)
+
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 76595fd..396e24d 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -26,7 +26,14 @@ elseif(LVGL_USE_CONF_H)
+     add_subdirectory(lvgl)
+ else()
+     set(LV_BUILD_USE_KCONFIG ON CACHE BOOL "use kconfig" FORCE)
+-    set(DOTCONFIG "${CMAKE_CURRENT_LIST_DIR}/.config")
++    # Check lvgl/.config first (natural output location when kconfig tooling runs
++    # against the lvgl submodule Kconfig tree), then fall back to the top-level
++    # project directory for in-tree usage.
++    if(EXISTS "${CMAKE_CURRENT_LIST_DIR}/lvgl/.config")
++        set(DOTCONFIG "${CMAKE_CURRENT_LIST_DIR}/lvgl/.config")
++    else()
++        set(DOTCONFIG "${CMAKE_CURRENT_LIST_DIR}/.config")
++    endif()
+     set(DEFCONFIG "${CMAKE_CURRENT_LIST_DIR}/configs/get_started.defconfig")
+     set(LV_BUILD_KCONFIG_ROOT "${CMAKE_CURRENT_LIST_DIR}/Kconfig" CACHE PATH "path to root kconfig" FORCE)
