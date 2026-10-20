@@ -6,7 +6,7 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=d8ff2d641cc45adce1b1882be29d1e35"
 SRC_URI = "${EIQ_AAF_CONNECTOR_SRC};branch=${SRCBRANCH}"
 EIQ_AAF_CONNECTOR_SRC ?= "git://github.com/nxp-imx-support/eiq-aaf-connector.git;protocol=https"
 SRCBRANCH = "master"
-SRCREV = "38a48d81f627902ef19cfac2a5b2ca3b8bcdcf00"
+SRCREV = "ffa9c8501d508d3249d286e82a6515ba28998079"
 
 inherit python_setuptools_build_meta
 
