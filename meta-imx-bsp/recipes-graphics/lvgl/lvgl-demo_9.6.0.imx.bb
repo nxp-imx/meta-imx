@@ -5,7 +5,7 @@ LICENSE = "MIT"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=802d3d83ae80ef5f343050bf96cce3a4 \
                     file://lvgl/LICENCE.txt;md5=4570b6241b4fced1d1d18eb691a0e083"
 
-DEPENDS = "python3-pcpp-native"
+DEPENDS = "python3-pcpp-native virtual/libgbm"
 
 PV .= "+git"
 
@@ -23,7 +23,7 @@ inherit cmake pkgconfig
 
 require lv-conf.inc
 
-PACKAGECONFIG ?= "g2d sdl wayland"
+PACKAGECONFIG ?= "g2d wayland"
 
 export SDKTARGETSYSROOT = "${STAGING_DIR_NATIVE}"
 
