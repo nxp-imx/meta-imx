@@ -6,6 +6,11 @@ require recipes-fsl/images/imx-image-multimedia.bb
 
 inherit populate_sdk_qt6
 
+# Exclude Qt WebEngine from the SDK: use essentials instead of the full
+# qt6-modules packagegroup (which pulls qtwebengine).
+TOOLCHAIN_TARGET_TASK:remove = "packagegroup-qt6-modules"
+TOOLCHAIN_TARGET_TASK:append = " packagegroup-qt6-essentials"
+
 CONFLICT_DISTRO_FEATURES = "directfb"
 
 IMAGE_INSTALL += " \
