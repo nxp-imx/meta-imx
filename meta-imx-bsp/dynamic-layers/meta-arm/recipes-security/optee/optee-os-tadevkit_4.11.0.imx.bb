@@ -1,4 +1,4 @@
 require optee-os-tadevkit-imx.inc
 
 SRCBRANCH = "lf_4.11.y"
-SRCREV = "89db0589925dc2452609a93f23e97a737c1a27dc"
+SRCREV = "5bb50db7b56709b2b6d4d8bf86744c41d94f3ece"
