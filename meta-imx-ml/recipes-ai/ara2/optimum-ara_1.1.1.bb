@@ -10,7 +10,7 @@ SRC_URI = "${OPTIMUM_ARA_SRC};branch=${SRCBRANCH}"
 OPTIMUM_ARA_SRC ?= "git://github.com/NXP/Optimum-Ara.git;protocol=https"
 SRCBRANCH = "main"
 
-SRCREV = "7a1cfa95ae557b2a8266cd29b21c93b0f7fc38a3"
+SRCREV = "7a1cfa95ae557b2a8266cd29b21c93b0f7fc38a3" 
 
 # PV (1.1.1) tracks the upstream Optimum-Ara release line; SRCREV pins the
 # matching commit on main. Bump both when moving to a new upstream release.
