@@ -3,7 +3,7 @@
 # i.MX Yocto Project Build Environment Setup Script
 #
 # Copyright (C) 2011-2016 Freescale Semiconductor
-# Copyright 2017, 2019-2024 NXP
+# Copyright 2017, 2019-2026 NXP
 #
 # This program is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by
@@ -37,10 +37,11 @@ usage()
     echo ""
     echo "Optional parameters:"
     echo "  -b BUILD_DIR    Specify build directory (default: 'build')"
-    echo "  -f              Enable all optional features (xen, jailhouse) for supported machines"
+    echo "  -f              Enable all optional features (xen, jailhouse, matter)"
     echo "                  Individual features can also be set via env vars:"
     echo "                    ENABLE_XEN=1       - Enable XEN (imx95/943/952 only)"
     echo "                    ENABLE_JAILHOUSE=1 - Enable Jailhouse (imx8m/imx9)"
+    echo "                    ENABLE_MATTER=1    - Enable Matter baseline components"
     echo "  -h              Display this help message"
     echo ""
     echo "Supported machines:"
@@ -68,7 +69,7 @@ clean_up()
     unset fsl_setup_help fsl_setup_error fsl_setup_flag
     unset usage clean_up
     unset ARM_DIR META_FSL_BSP_RELEASE
-    unset ENABLE_ALL_FEATURES ENABLE_XEN ENABLE_JAILHOUSE
+    unset ENABLE_ALL_FEATURES ENABLE_XEN ENABLE_JAILHOUSE ENABLE_MATTER
     exit_message clean_up
 }
 
@@ -182,8 +183,6 @@ hook_in_layer meta-imx/meta-imx-sdk
 hook_in_layer meta-imx/meta-imx-ml
 hook_in_layer meta-imx/meta-imx-v2x
 hook_in_layer meta-nxp-demo-experience
-hook_in_layer meta-nxp-connectivity/meta-nxp-matter-baseline
-hook_in_layer meta-nxp-connectivity/meta-nxp-openthread
 
 echo "" >> $BUILD_DIR/conf/bblayers.conf
 echo "BBLAYERS += \"\${BSPDIR}/sources/meta-arm/meta-arm\"" >> $BUILD_DIR/conf/bblayers.conf
@@ -205,11 +204,12 @@ echo "This setup is optimized for NXP development boards and is not appropriate 
 
 bitbake-config-build enable-fragment core/yocto/root-login-with-empty-password
 
-# Enable hypervisor fragments based on machine family and opt-in env vars.
-# Use -f flag or set individual env vars: ENABLE_XEN=1, ENABLE_JAILHOUSE=1
+# Enable optional fragments based on opt-in env vars or -f flag.
+# Use -f flag or set individual env vars: ENABLE_XEN=1, ENABLE_JAILHOUSE=1, ENABLE_MATTER=1
 if [ "${ENABLE_ALL_FEATURES}" = "true" ]; then
     ENABLE_XEN=1
     ENABLE_JAILHOUSE=1
+    ENABLE_MATTER=1
 fi
 case $MACHINE in
 imx95*|imx943*|imx952*)
@@ -229,6 +229,12 @@ imx8m*|imx9*)
     fi
     ;;
 esac
+
+if [ "${ENABLE_MATTER}" = "1" ]; then
+    echo "INFO: Hooking-in Matter layers for $MACHINE"
+    hook_in_layer meta-nxp-connectivity/meta-nxp-matter-baseline
+    hook_in_layer meta-nxp-connectivity/meta-nxp-openthread
+fi
 
 echo -e "================================================================================================\n"
 

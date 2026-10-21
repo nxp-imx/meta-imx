@@ -137,6 +137,22 @@ $ MACHINE=imx95-19x19-lpddr5-evk DISTRO=fsl-imx-xwayland source ./imx-setup-rele
 
 When enabled, the corresponding `DISTRO_FEATURES` (`xen` or `jailhouse`) are appended to `local.conf` via build configuration fragments located in `meta-imx-sdk/conf/fragments/imx/`. The `meta-virtualization` layer (included by default) provides the required recipes.
 
+#### Matter Support
+
+Matter (formerly Project CHIP) baseline components can be enabled during build setup for any supported i.MX machine by setting the `ENABLE_MATTER` environment variable before sourcing the setup script.
+
+**Enable Matter on any supported machine:**
+```
+$ ENABLE_MATTER=1 MACHINE=imx93-11x11-lpddr4x-evk DISTRO=fsl-imx-xwayland source ./imx-setup-release.sh -b build
+```
+
+**Enable all optional features including Matter using the `-f` flag:**
+```
+$ MACHINE=imx95-19x19-lpddr5-evk DISTRO=fsl-imx-xwayland source ./imx-setup-release.sh -b build -f
+```
+
+When enabled, the `meta-nxp-connectivity/meta-nxp-matter-baseline` and `meta-nxp-connectivity/meta-nxp-openthread` layers are added to `bblayers.conf`. These layers provide the Matter baseline recipes including `packagegroup-nxp-matter-baseline`. The layers are only included when Matter is explicitly opted in — they are not added to the default build.
+
 #### Setup for an existing build folder
 
 In order to configure a Linux shell for building in an existing build folder:
