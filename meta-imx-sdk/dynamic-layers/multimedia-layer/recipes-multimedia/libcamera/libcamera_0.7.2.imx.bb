@@ -119,7 +119,7 @@ SRCREV = "c6b8aec0bee1d21dee9388b251c0de0c2491d502"
 
 PACKAGECONFIG = "dng gst kms python"
 
-ARM_PIPELINES .= ",nxp/neo"
+ARM_PIPELINES .= ",nxp/neo,rkisp1"
 
 EXTRA_OEMESON += " \
     --python.platlibdir=${PYTHON_SITEPACKAGES_DIR} \
