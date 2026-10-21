@@ -8,7 +8,7 @@ SRC_URI = "${UBOOT_SRC};branch=${SRCBRANCH}"
 UBOOT_SRC ?= "git://github.com/nxp-imx/uboot-imx.git;protocol=https"
 SRCBRANCH = "lf_v2026.04"
 LOCALVERSION ?= "-${SRCBRANCH}"
-SRCREV = "3afef2668f8de78b567c1eae4a5bcd1072cc6e8b"
+SRCREV = "5b641f62184d34414cf670ac58014027ba20d6e1"
 
 DEPENDS += "\
     bc-native \
