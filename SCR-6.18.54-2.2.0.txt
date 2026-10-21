@@ -331,7 +331,7 @@ Origin:                      NXP (BSD-3-clause)
 
 --------------------------------------------
 
-Package:                     zephyr-demo-imx-4.5-f78c4de
+Package:                     zephyr-demo-imx-4.5-c136c73
 Version:                     4.5
 Outgoing License:            Apache-2.0 
 License File:                LICENSE
@@ -489,7 +489,7 @@ Origin:                      NXP (BSD-3-Clause)
 --------------------------------------------
 
 Package:                     imx-smw.git
-Version:                     5.5
+Version:                     6.0
 Outgoing License:            BSD-3-Clause 
 License File:                LICENSE
 Package Category:            BSP
@@ -1760,8 +1760,8 @@ Origin:                      NXP (LA_OPT_Online Code Hosting NXP_Software_Licens
 
 --------------------------------------------
 
-Package:                     imx-nxp-ara2-3.0-f0e5c95.bin
-Version:                     3.0
+Package:                     imx-nxp-ara2-3.0.1-f0e5c95.bin
+Version:                     3.0.1
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                COPYING
 Package Category:            MachineLearning
@@ -1778,7 +1778,7 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
 --------------------------------------------
 
 Package:                     optimum-ara.git
-Version:                     1.1.0
+Version:                     1.1.1
 Outgoing License:            Apache-2.0 
 License File:                LICENSE.txt
 Package Category:            MachineLearning
