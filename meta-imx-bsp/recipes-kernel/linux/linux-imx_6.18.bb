@@ -21,7 +21,7 @@ SRC_URI = "${LINUX_IMX_SRC}"
 LINUX_IMX_SRC ?= "git://github.com/nxp-imx/linux-imx.git;protocol=https;branch=${SRCBRANCH}"
 SRCBRANCH = "lf-6.18.y"
 KBRANCH = "${SRCBRANCH}"
-SRCREV = "a8931f6162ae34629ffe70253a9143b035019d11"
+SRCREV = "f33ca7ae940540484eb1c7a092ab463e09d01da0"
 
 
 # PV is defined in the base in linux-imx.inc file and uses the LINUX_VERSION definition
