@@ -528,6 +528,16 @@ Origin:                      NXP (BSD-3-Clause)
 
 --------------------------------------------
 
+Package:                     mbedtls.git
+Version:                     3.6.7.imx
+Outgoing License:            Apache-2.0 | GPL-2.0-or-later 
+License File:                LICENSE
+Package Category:            BSP
+Type of Content:             source
+Description and comments:    Lightweight crypto and SSL/TLS library
+Release Location:            https://github.com/nxp-imx/mbedtls -b lf-6.18.54-2.2.0
+--------------------------------------------
+
 Package:                     oem-prov-app.git
 Version:                     
 Outgoing License:            BSD-3-Clause 
