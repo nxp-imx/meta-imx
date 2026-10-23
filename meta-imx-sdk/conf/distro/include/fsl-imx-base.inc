@@ -66,7 +66,6 @@ TOOLCHAIN_HOST_TASK:append = " \
     nativesdk-libatomic nativesdk-libatomic-dev \
     nativesdk-libstdc++ nativesdk-libstdc++-dev \
     nativesdk-libgomp nativesdk-libgomp-dev \
-    nativesdk-libssp nativesdk-libssp-dev \
     nativesdk-g++ nativesdk-g++-symlinks \
     nativesdk-gnutls-dev \
 "
