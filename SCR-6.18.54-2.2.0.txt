@@ -135,7 +135,7 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
 
 --------------------------------------------
 
-Package:                     firmware-ele-imx-3.1.0-80f635c.bin
+Package:                     firmware-ele-imx-3.1.0-1144898.bin
 Version:                     3.1.0
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                COPYING
@@ -1639,8 +1639,8 @@ Origin:                      NXP (Apache-2.0)
 --------------------------------------------
 
 Package:                     neutron.git
-Version:                     3.1.1
-Outgoing License:            LA_OPT_NXP_Software_License v63 May 2025 Additional distribution license granted - Section 2.3 applies
+Version:                     3.3.0
+Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                LICENSE.txt
 Package Category:            MachineLearning
 Type of Content:             source
@@ -1770,7 +1770,7 @@ Origin:                      NXP (LA_OPT_Online Code Hosting NXP_Software_Licens
 
 --------------------------------------------
 
-Package:                     imx-nxp-ara2-3.0.1-f0e5c95.bin
+Package:                     imx-nxp-ara2-3.0.1-f3c0b15.bin
 Version:                     3.0.1
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                COPYING
