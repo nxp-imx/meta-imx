@@ -379,13 +379,13 @@ LTO = ""
 #########################################
 # NXP i.MX overrides
 
-PV = "26.2.y.imx"
+PV = "26.2.5.imx"
 
 SRC_URI = "${MESA_IMX_SRC};branch=${SRCBRANCH} \
            file://rusticl.sh \
            file://imx-performance-default.conf"
 MESA_IMX_SRC ?= "git://github.com/nxp-imx/mesa-imx.git;protocol=https"
-SRCBRANCH = "panthor-26.2.y"
+SRCBRANCH = "imx-26.2.5"
 S = "${UNPACKDIR}/${BP}"
 
 SRCREV = "816acb5844c074701c84f95148d1cf9280928b68"
