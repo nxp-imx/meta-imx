@@ -1,6 +1,6 @@
 
 SRCBRANCH = "lf-6.18.54_2.2.0"
-SRCREV = "81efd42ac63c80c90273baecf3f3d9043fd906be"
+SRCREV = "81efd42ac63c80c90273baecf3f3d9043fd906be" 
 
 do_install:append() {
     install -d ${D}${bindir}
