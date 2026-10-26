@@ -742,8 +742,8 @@ Origin:                      ISP8000NANO - VeriSilicon Holdings Co., Ltd. (GPL-2
 
 --------------------------------------------
 
-Package:                     isp-imx-4.2.2.26.3-e4002a7.bin
-Version:                     4.2.2.26.3
+Package:                     isp-imx-4.2.2.26.4-f96b8f7.bin
+Version:                     4.2.2.26.4
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                COPYING
 Package Category:            Graphics
