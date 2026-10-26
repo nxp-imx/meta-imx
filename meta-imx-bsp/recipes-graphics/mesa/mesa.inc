@@ -388,7 +388,7 @@ MESA_IMX_SRC ?= "git://github.com/nxp-imx/mesa-imx.git;protocol=https"
 SRCBRANCH = "imx-26.2.5"
 S = "${UNPACKDIR}/${BP}"
 
-SRCREV = "816acb5844c074701c84f95148d1cf9280928b68"
+SRCREV = "816acb5844c074701c84f95148d1cf9280928b68" 
 
 PACKAGECONFIG:append:imxmali = " panfrost"
 
