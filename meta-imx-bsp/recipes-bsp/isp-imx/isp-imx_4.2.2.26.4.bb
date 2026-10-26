@@ -5,9 +5,9 @@ LICENSE = "Proprietary"
 LIC_FILES_CHKSUM = "file://COPYING;md5=ef4f968b9dae8ba406390cd617c2301d"
 DEPENDS = "boost libdrm virtual/libg2d libtinyxml2 jsoncpp patchelf-native"
 
-SRC_URI[sha256sum] = "3269f2815da65ad2462732440e448ea05d0ddbb29aecdb5ca653989dbbd725d3"
+SRC_URI[sha256sum] = "2a3410856c35f82b69404d806dbf0fc2ffedbda97a1f96e440808bd972c0f6c3"
 
-IMX_SRCREV_ABBREV = "e4002a7"
+IMX_SRCREV_ABBREV = "f96b8f7"
 
 inherit fsl-eula2-unpack2 fsl-eula-recent cmake systemd use-imx-headers
 
