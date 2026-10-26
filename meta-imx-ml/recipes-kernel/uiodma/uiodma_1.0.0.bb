@@ -9,7 +9,7 @@ SRCBRANCH = "main"
 
 SRCREV = "d2a8cb6e09d8c491864527d75655819e13d2ec0a"
 
-S = "${UNPACKDIR}/${BPN}-${PV}/uiodma_cache_management"
+S = "${UNPACKDIR}/${PN}-${PV}/${PN}"
 
 inherit module
 
