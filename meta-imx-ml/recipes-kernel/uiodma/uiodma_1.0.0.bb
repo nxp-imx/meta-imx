@@ -5,7 +5,7 @@ LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/GPL-2.0-only;md5=801f80980d171d
 
 SRC_URI = "${UIODMA_SRC};branch=${SRCBRANCH}"
 UIODMA_SRC ?= "git://github.com/nxp-imx-support/uiodma-driver.git;protocol=https"
-SRCBRANCH = "main"
+SRCBRANCH = "lf-6.18.54_2.2.0"
 
 SRCREV = "d2a8cb6e09d8c491864527d75655819e13d2ec0a"
 
