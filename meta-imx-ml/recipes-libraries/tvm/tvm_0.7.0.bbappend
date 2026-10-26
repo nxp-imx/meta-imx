@@ -10,7 +10,7 @@ SRC_URI = "${TVM_SRC};branch=${SRCBRANCH}\
 "
 TVM_SRC ?= "git://github.com/nxp-imx/eiq-tvm-imx.git;protocol=https"
 SRCBRANCH = "lf-6.18.54_2.2.0"
-SRCREV = "2b3c6c7351aaae4ea281e822e5894a138345578f"
+SRCREV = "2b3c6c7351aaae4ea281e822e5894a138345578f" 
 
 EXTRA_OECMAKE += "\
     -DCMAKE_POLICY_VERSION_MINIMUM=3.5 \
