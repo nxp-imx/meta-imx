@@ -11,7 +11,7 @@ DEPENDS = "ethos-u-driver-stack litert-flatbuffers-native ethos-u-vela"
 require litert-${PV}.inc
 
 TENSORFLOW_LITE_ETHOSU_DELEGATE_SRC ?= "git://github.com/nxp-imx/tflite-ethosu-delegate-imx.git;protocol=https" 
-SRCBRANCH_ethosu = "master"
+SRCBRANCH_ethosu = "lf-6.18.54_2.2.0"
 SRCREV_ethosu = "008990354415f2b12cb51f87734892e220fa1e1e"
 
 SRCREV_FORMAT = "ethosu_tf"
