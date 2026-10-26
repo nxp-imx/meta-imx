@@ -7,7 +7,7 @@ SRC_URI = "${UIODMA_SRC};branch=${SRCBRANCH}"
 UIODMA_SRC ?= "git://github.com/nxp-imx-support/uiodma-driver.git;protocol=https"
 SRCBRANCH = "lf-6.18.54_2.2.0"
 
-SRCREV = "d2a8cb6e09d8c491864527d75655819e13d2ec0a"
+SRCREV = "0a9771f5eb597938523a13dd35cf6135a8ccf962"
 
 S = "${UNPACKDIR}/${PN}-${PV}/${PN}"
 
