@@ -1,4 +1,4 @@
-SRCBRANCH = "imx-4.21.y"
+SRCBRANCH = "lf-6.18.54_2.2.0"
 XEN_SRC ?= "git://github.com/nxp-imx/imx-xen.git;protocol=https"
 SRC_URI = " ${XEN_SRC};branch=${SRCBRANCH} \
             file://0001-ARM-Drop-ThumbEE-support.patch"
