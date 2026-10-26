@@ -288,7 +288,7 @@ SRC_URI = " \
     file://qemu-guest-agent.udev \
 "
 QEMU_SRC ?= "git://github.com/nxp-imx/imx-qemu.git;protocol=https;"
-SRCBRANCH_imx-qemu = "imx-10.2.y"
+SRCBRANCH_imx-qemu = "lf-6.18.54_2.2.0"
 SRCREV_imx-qemu = "965c5bcdb64ae79a955854e2c08b027b4bbb2eed"
 SRCREV_berkeley-softfloat-3 = "b64af41c3276f97f0e181920400ee056b9c88037"
 SRCREV_berkeley-testfloat-3 = "e7af9751d9f9fd3b47911f51a5cfd08af256a9ab"
