@@ -8,7 +8,7 @@ DEPENDS += "python3-hatchling-native"
 
 SRC_URI = "${OPTIMUM_ARA_SRC};branch=${SRCBRANCH}"
 OPTIMUM_ARA_SRC ?= "git://github.com/NXP/Optimum-Ara.git;protocol=https"
-SRCBRANCH = "main"
+SRCBRANCH = "lf-6.18.54_2.2.0"
 
 SRCREV = "8ed95925342c8404c9131008024fa24a8a46237a"
 
