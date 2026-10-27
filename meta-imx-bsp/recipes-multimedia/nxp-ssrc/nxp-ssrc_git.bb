@@ -10,7 +10,7 @@ PV = "2.2.3+git"
 SRCBRANCH = "MM_04.11.02_2610_L6.18.54"
 NXP_SSRC_SRC ?= "git://github.com/nxp-imx/nxp-ssrc.git;protocol=https"
 SRC_URI = "${NXP_SSRC_SRC};branch=${SRCBRANCH}"
-SRCREV = "6d2e97ca18af5350ff8bd7868d7d802135280656"
+SRCREV = "6d2e97ca18af5350ff8bd7868d7d802135280656" 
 
 inherit pkgconfig
 
