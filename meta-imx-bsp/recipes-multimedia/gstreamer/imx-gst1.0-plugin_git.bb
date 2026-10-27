@@ -39,7 +39,7 @@ PV = "4.11.2+git${SRCPV}"
 
 SRC_URI = "${IMXGST_SRC};branch=${SRCBRANCH}"
 IMXGST_SRC ?= "git://github.com/nxp-imx/imx-gst1.0-plugin.git;protocol=https"
-SRCBRANCH = "master"
+SRCBRANCH = "MM_04.11.02_2610_L6.18.54"
 SRCREV = "043698def71d05ebb42a9824eb62623ff8bcb9c5"
 
 
