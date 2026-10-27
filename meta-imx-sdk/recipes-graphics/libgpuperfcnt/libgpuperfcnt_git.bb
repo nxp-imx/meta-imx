@@ -8,7 +8,7 @@ PV = "1.4.0+git"
 SRC_URI = "${GPUPERFCNT};branch=${SRCBRANCH}"
 GPUPERFCNT ?= "git://github.com/nxp-imx/libgpuperfcnt.git;protocol=https"
 SRCBRANCH = "release"
-SRCREV = "00f2448c4c2f9fe42042baf1dc7676bec6cbbb43"
+SRCREV = "5fd02f78254df1019912d8a4e6da51cd391370c8"
 
 inherit cmake pkgconfig
 
