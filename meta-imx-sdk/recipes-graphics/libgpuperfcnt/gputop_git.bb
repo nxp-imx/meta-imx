@@ -33,7 +33,7 @@ do_install:append() {
 PACKAGE_ARCH = "${MACHINE_SOCARCH}"
 PACKAGES = "${PN}"
 FILES:${PN} += "${mandir}/*"
-INSANE_SKIP:${PN} += "installed-vs-shipped dev-so rpaths dev-deps"
+INSANE_SKIP:${PN} += "installed-vs-shipped"
 
 # Compatible only with i.MX with GPU
 COMPATIBLE_MACHINE        = "(^$)"
