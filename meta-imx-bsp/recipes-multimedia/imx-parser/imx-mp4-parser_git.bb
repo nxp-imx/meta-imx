@@ -9,7 +9,7 @@ PV = "4.11.2+git"
 
 DEPENDS = "imx-parser"
 
-SRCBRANCH = "master"
+SRCBRANCH = "MM_04.11.02_2610_L6.18.54"
 IMXMP4PARSER_SRC ?= "git://github.com/nxp-imx/imx-mp4-parser.git;protocol=https"
 SRC_URI = "${IMXMP4PARSER_SRC};branch=${SRCBRANCH}"
 SRCREV = "aded5d796ff5817936aad966ba091472bb52955c"
