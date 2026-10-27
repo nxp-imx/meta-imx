@@ -12,7 +12,7 @@ PV = "2.6.0+git"
 SRC_URI = "${IMX_G2D_DPU_SRC};branch=${SRCBRANCH}"
 IMX_G2D_DPU_SRC ?= "git://github.com/nxp-imx/imx-dpu-g2d.git;protocol=https"
 SRCBRANCH = "imx_2.6"
-SRCREV = "711d497de012f42de7a12509045d5245a034e5f5"
+SRCREV = "03f30a678591749e469fb6e152a07dc1874e0ae5"
 
 S:append = "/source"
 
