@@ -222,7 +222,7 @@ imx95*|imx943*|imx952*)
         bitbake-config-build enable-fragment fsl-sdk-release/imx/jailhouse
     fi
     ;;
-imx8m*|imx9*)
+imx8m*|imx8ulp*|imx9*)
     if [ "${ENABLE_JAILHOUSE}" = "1" ]; then
         echo "INFO: Enabling Jailhouse fragment for $MACHINE"
         bitbake-config-build enable-fragment fsl-sdk-release/imx/jailhouse
