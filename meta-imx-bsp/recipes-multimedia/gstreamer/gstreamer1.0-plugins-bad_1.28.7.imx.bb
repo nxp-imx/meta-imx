@@ -186,7 +186,7 @@ SRC_URI:remove = "https://gstreamer.freedesktop.org/src/gst-plugins-bad/gst-plug
 SRC_URI:prepend = "${GST1.0-PLUGINS-BAD_SRC};branch=${SRCBRANCH} "
 GST1.0-PLUGINS-BAD_SRC ?= "git://github.com/nxp-imx/gst-plugins-bad.git;protocol=https"
 SRCBRANCH = "MM_04.11.02_2610_L6.18.54"
-SRCREV = "20cc4f5000b06719e480d5a5bbfbdfa616a5cd11"
+SRCREV = "5ed328f11d17a602f8da12b1325233f3d0de6b42"
 
 inherit use-imx-headers use-imx-wayland-protocols
 
