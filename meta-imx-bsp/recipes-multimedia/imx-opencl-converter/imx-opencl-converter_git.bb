@@ -8,7 +8,7 @@ DEPENDS = "virtual/libopencl1"
 
 PV = "1.1.0+git"
 
-SRCBRANCH = "master"
+SRCBRANCH = "MM_04.11.02_2610_L6.18.54"
 OPENCL_CONVERTER_SRC ?= "git://github.com/nxp-imx/imx-opencl-converter.git;protocol=https"
 SRC_URI = "${OPENCL_CONVERTER_SRC};branch=${SRCBRANCH}"
 SRCREV = "d00a0416f11af47c03d2a105e16a8f1a48346b7d"
