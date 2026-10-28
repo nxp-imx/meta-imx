@@ -69,4 +69,4 @@ CVE_STATUS_GROUPS = "CVE_STATUS_KERNEL"
 CVE_STATUS_KERNEL = " \
     CVE-2026-43414 CVE-2026-64067 CVE-2026-72329 CVE-2026-72477 CVE-2026-74723 CVE-2026-99999 \
 "
-CVE_STATUS_KERNEL[status] = "cpe-stable-backport: Backported in NXP LTS Kernel 6.18.37"
+CVE_STATUS_KERNEL[status] = "cpe-stable-backport: Backported in NXP LTS Kernel 6.18.54"
