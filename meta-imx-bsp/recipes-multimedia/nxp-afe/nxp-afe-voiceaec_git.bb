@@ -12,7 +12,7 @@ PV = "1.0+git"
 SRC_URI = "${NXPAFE_VOICETFLITE_SRC};branch=${SRCBRANCH}"
 NXPAFE_VOICETFLITE_SRC ?= "git://github.com/nxp-imx/imx-voice-tflite.git;protocol=https"
 SRCBRANCH = "MM_04.11.02_2610_L6.18.54"
-SRCREV = "2b5ab8f126052d0916e17b5c5a46726d4a03effb" 
+SRCREV = "10a1a1591715028fe07d8df1e24dbcc8c676a2c1"
 
 
 inherit pkgconfig
