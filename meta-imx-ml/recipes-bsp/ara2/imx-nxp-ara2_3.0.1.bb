@@ -24,7 +24,7 @@ LIC_FILES_CHKSUM += "\
 
 require imx-nxp-ara2.inc
 
-IMX_SRCREV_ABBREV = "c30f1e1"
-SRC_URI[sha256sum] = "9e54aa8023088f4d313f28d9e1c96d36b4f1ce7fdb30c1e1fd5b989c4441bfcf"
+IMX_SRCREV_ABBREV = "b1bf027"
+SRC_URI[sha256sum] = "0de14450510be026df591e4800621e9343d801a0065f90c5f564a1fc58ed06bc"
 
 inherit fsl-eula2-unpack2 fsl-eula-recent
