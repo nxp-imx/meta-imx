@@ -13,7 +13,7 @@ DPDK_SRC ?= "git://github.com/nxp-qoriq/dpdk;protocol=https"
 SRCBRANCH = "25.11-lf-rel"
 
 STABLE = "-stable"
-SRCREV = "c3963a7db51ae1afb86bb22a76854549a0ffab08"
+SRCREV = "da013e68747fcebf4f9ba3f0b1c313650f905848"
 
 CVE_PRODUCT = "data_plane_development_kit"
 
