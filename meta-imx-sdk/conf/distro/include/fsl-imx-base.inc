@@ -69,3 +69,7 @@ TOOLCHAIN_HOST_TASK:append = " \
     nativesdk-g++ nativesdk-g++-symlinks \
     nativesdk-gnutls-dev \
 "
+
+# Include licenses and license manifest in rootfs
+COPY_LIC_MANIFEST ?= "1"
+COPY_LIC_DIRS ?= "1"
