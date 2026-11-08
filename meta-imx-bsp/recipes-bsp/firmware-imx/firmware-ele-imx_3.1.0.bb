@@ -8,8 +8,8 @@ LIC_FILES_CHKSUM = "file://COPYING;md5=ef4f968b9dae8ba406390cd617c2301d"
 inherit fsl-eula-unpack use-imx-security-controller-firmware deploy
 
 SRC_URI = "${FSL_MIRROR}/${BP}-${IMX_SRCREV_ABBREV}.bin;fsl-eula=true"
-IMX_SRCREV_ABBREV = "eef8754"
-SRC_URI[sha256sum] = "b7e297f03c12322cd8785275dee28385db95de85d37968baa4d4430ce1a132aa"
+IMX_SRCREV_ABBREV = "6be32b5"
+SRC_URI[sha256sum] = "9c29176d728f83951374e83ed9d2128c1162589e7b16fd790c6b42a62394dc90"
 
 S = "${UNPACKDIR}/${BP}-${IMX_SRCREV_ABBREV}"
 
