@@ -10,7 +10,7 @@ DEPENDS = "zlib libpng procps python3-native"
 SRC_URI = "${APITRACE_SRC};branch=${SRCBRANCH}"
 APITRACE_SRC ?= "gitsm://github.com/nxp-imx/apitrace-imx.git;protocol=https"
 SRCBRANCH = "imx_13.0"
-SRCREV = "de5e6b93dac8e81d339d6afa9b27c693a55a8147"
+SRCREV = "0d3ec721dd2e9a838df6a6c17cc2b9f40b068225"
 
 inherit cmake pkgconfig
 
