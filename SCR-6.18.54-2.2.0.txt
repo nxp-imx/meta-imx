@@ -536,6 +536,10 @@ Package Category:            BSP
 Type of Content:             source
 Description and comments:    Lightweight crypto and SSL/TLS library
 Release Location:            https://github.com/nxp-imx/mbedtls -b lf-6.18.54-2.2.0
+Origin:                      NXP (Apache-2.0 OR GPL-2.0-or-later)
+                             Mbed-TLS (Apache-2.0 OR GPL-2.0-or-later) - https://github.com/Mbed-TLS/mbedtls
+                             Project Everest (Apache-2.0) - https://project-everest.github.io
+                             Manuel Pégourié-Gonnard (Apache-2.0 OR GPL-2.0-or-later, re-distributed by Mbed-TLS with permission from author) - https://github.com/mpg/p256-m
 --------------------------------------------
 
 Package:                     oem-prov-app.git
