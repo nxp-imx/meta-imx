@@ -59,7 +59,8 @@ RDEPENDS_EDGE_LOCK_SECURE_ENCLAVE:mx943-nxp-bsp  = " \
     itest \
     python3-requests"
 RDEPENDS_EDGE_LOCK_SECURE_ENCLAVE:mx95-nxp-bsp   = " \
-    imx-secure-enclave imx-secure-enclave-seco\
+    imx-secure-enclave imx-secure-enclave-seco \
+    imx-secure-enclave-test \
     itest \
     python3-requests"
 RDEPENDS_EDGE_LOCK_SECURE_ENCLAVE:mx952-nxp-bsp  = " \
