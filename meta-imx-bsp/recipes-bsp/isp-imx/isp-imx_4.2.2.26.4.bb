@@ -5,7 +5,7 @@ LICENSE = "Proprietary"
 LIC_FILES_CHKSUM = "file://COPYING;md5=ef4f968b9dae8ba406390cd617c2301d"
 DEPENDS = "boost libdrm virtual/libg2d libtinyxml2 jsoncpp patchelf-native"
 
-SRC_URI[sha256sum] = "2a3410856c35f82b69404d806dbf0fc2ffedbda97a1f96e440808bd972c0f6c3"
+SRC_URI[sha256sum] = "474dfe645bc1b58a3b7b4d77586c56e72b800f799e479b641cd6013f5d6dd947"
 
 IMX_SRCREV_ABBREV = "f96b8f7"
 
