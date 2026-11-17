@@ -12,7 +12,7 @@ require litert-${PV}.inc
 
 TENSORFLOW_LITE_VX_DELEGATE_SRC ?= "git://github.com/nxp-imx/tflite-vx-delegate-imx.git;protocol=https" 
 SRCBRANCH_vx = "lf-6.18.54_2.2.0"
-SRCREV_vx = "dcc104327668dd03b0469b10979dfff0a18371e4" 
+SRCREV_vx = "4a48d3ba679ae49470758c702ebc0db9698244a2"
 
 SRCREV_FORMAT = "vx_tf"
 
