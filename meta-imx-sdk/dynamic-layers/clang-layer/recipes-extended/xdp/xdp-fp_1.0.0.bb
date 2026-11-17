@@ -7,7 +7,7 @@ DEPENDS = "clang-cross-${TARGET_ARCH} elfutils libbpf zlib zstd"
 SRC_URI = "${DPDK_XDP_SRC};branch=${SRCBRANCH}"
 DPDK_XDP_SRC ?= "git://github.com/nxp-imx/imx-xdp-fp;protocol=https"
 SRCBRANCH = "fpr"
-SRCREV = "e31d3d728696d44368fedfc99b42638e9224aa52"
+SRCREV = "5921dd14f49e654c0273b73ffbc3b49b6aad7c5d"
 
 export SDKTARGETSYSROOT = "${STAGING_DIR_TARGET}"
 
