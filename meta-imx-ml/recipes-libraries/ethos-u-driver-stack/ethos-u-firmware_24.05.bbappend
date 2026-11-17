@@ -1,3 +1,3 @@
 
 SRCBRANCH = "lf-6.18.54_2.2.0"
-SRCREV = "db1374a29f4638a3e5c99a4b2aa3ea65694116bb" 
+SRCREV = "a8b52cbfdd70d933f53dc3719a0ceac418a0e0de"
