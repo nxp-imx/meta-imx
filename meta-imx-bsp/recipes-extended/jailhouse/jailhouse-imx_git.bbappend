@@ -4,7 +4,7 @@ SRC_URI += "file://0001-Revert-driver-sysfs-Update-bin_attribute-version-che.pat
 SRC_URI:remove = "file://0001-YOCIMX-9281-1-Fix-gcc15-errors.patch \
                   file://0002-YOCIMX-9281-2-hypervisor-arm64-fix-strh-usage.patch"
 SRCBRANCH = "lf-6.18.54_2.2.0"
-SRCREV = "a2c6886470b518de1d04f72cec28c98faef209e5"
+SRCREV = "8de513f33a983f5f630563f7d31ef3f51ab7c9fe"
 
 PV = "2023.03+git${SRCPV}"
 
