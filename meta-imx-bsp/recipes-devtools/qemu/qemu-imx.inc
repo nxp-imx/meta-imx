@@ -289,7 +289,7 @@ SRC_URI = " \
 "
 QEMU_SRC ?= "git://github.com/nxp-imx/imx-qemu.git;protocol=https;"
 SRCBRANCH_imx-qemu = "lf-6.18.54_2.2.0"
-SRCREV_imx-qemu = "c31617ba08d1e21ec336cfeab4df523a18aa1613"
+SRCREV_imx-qemu = "092e5d9da83d1e61b57716cf116de4108d9f6e58"
 SRCREV_berkeley-softfloat-3 = "b64af41c3276f97f0e181920400ee056b9c88037"
 SRCREV_berkeley-testfloat-3 = "e7af9751d9f9fd3b47911f51a5cfd08af256a9ab"
 SRCREV_keycodemapdb = "f5772a62ec52591ff6870b7e8ef32482371f22c6"
