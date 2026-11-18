@@ -14,7 +14,7 @@ SRCBRANCH = "release/version_2.x"
 
 PV = "2.4+git${SRCPV}"
 
-SRCREV = "f2c2ce7fbe74201190268461634d473ba6c61be6"
+SRCREV = "7131a2485ce57884068da01380c9a7f6034fec48"
 
 inherit cmake pkgconfig
 
