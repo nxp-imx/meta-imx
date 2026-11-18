@@ -5,7 +5,7 @@ LIC_FILES_CHKSUM = "file://LICENSE;md5=b234ee4d69f5fce4486a80fdaf4a4263"
 SRC_URI = "${DPDK_EXTRAS_SRC};branch=${SRCBRANCH}"
 DPDK_EXTRAS_SRC ?= "git://github.com/nxp-qoriq/dpdk-extras.git;protocol=https"
 SRCBRANCH = "main"
-SRCREV = "8c2c2265785fdc1e28ee1163e0797875cb5d2411"
+SRCREV = "a0a49b9fb698aa45611a42666271e78af4573281"
 
 inherit module
 
