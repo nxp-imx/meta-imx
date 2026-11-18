@@ -10,7 +10,7 @@ GPUTOP_SRC ?= "git://github.com/nxp-imx/imx-gputop.git;protocol=https"
 SRCBRANCH = "release"
 SRC_URI = "${GPUTOP_SRC};branch=${SRCBRANCH} \
           file://0001-CMakeLists.txt-Update-cmake_minimum_required-to-3.5.patch"
-SRCREV = "9c44d5f0601a7f1c2473072da9b10f75c3571b58"
+SRCREV = "345b644efdd2fe778847a7ddc2415304e8aaa692"
 
 
 inherit cmake pkgconfig
