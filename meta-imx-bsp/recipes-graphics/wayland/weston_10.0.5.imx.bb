@@ -165,7 +165,7 @@ SRC_URI:prepend = "${WESTON_SRC};branch=${SRCBRANCH} "
 WESTON_SRC ?= "git://github.com/nxp-imx/weston-imx.git;protocol=https"
 SRC_URI += "file://0001-Revert-protocol-no-found-wayland-scanner-with-Yocto-.patch"
 SRCBRANCH = "weston-imx-10.0.5"
-SRCREV = "7380bf8cfc01a9f7179b5687378467bdb5d1f4df"
+SRCREV = "0ab3add20f91cbb5fbd8ff2ddf7a0433c14d120e"
 
 inherit use-imx-wayland-protocols
 
