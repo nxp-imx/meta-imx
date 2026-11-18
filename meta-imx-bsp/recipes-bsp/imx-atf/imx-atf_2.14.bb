@@ -10,7 +10,7 @@ PV .= "+git${SRCPV}"
 SRC_URI = "${ATF_SRC};branch=${SRCBRANCH}"
 ATF_SRC ?= "git://github.com/nxp-imx/imx-atf.git;protocol=https"
 SRCBRANCH = "lf_v2.14"
-SRCREV = "8bf1f5c47d5e55d53d51abaec97254dbea52bcda"
+SRCREV = "40290e72f38ae48daa75e3abe74af46bdfaf9106"
 
 inherit deploy
 
