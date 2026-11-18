@@ -13,7 +13,7 @@ PV = "2.6.0+git"
 SRC_URI = "${IMX_G2D_GPU_SRC};branch=${SRCBRANCH}"
 IMX_G2D_GPU_SRC ?= "git://github.com/nxp-imx/imx-gpu-g2d.git;protocol=https"
 SRCBRANCH = "imx_2.6"
-SRCREV = "83b67d464e40b0f3f742824f40b8b5a7e140a596"
+SRCREV = "e45f7d2ee1c06454d5d33a95c98dcf07ecc2726a"
 
 S:append = "/source"
 
