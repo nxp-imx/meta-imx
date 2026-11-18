@@ -7,7 +7,7 @@ DEPENDS = "libnfnetlink libnetfilter-conntrack libxcrypt elfutils libbpf zlib li
 SRC_URI = "${DPDK_CMM_SRC};branch=${SRCBRANCH}"
 DPDK_CMM_SRC ?= "git://github.com/nxp-imx/cmm;protocol=https"
 SRCBRANCH = "xdp_cmm"
-SRCREV = "4db6470481d60dd786e2e60fc44b1cb69f05e8e5"
+SRCREV = "0cb8f96b472b8bc7bad7aa2dca7bd8c40a7911df"
 
 inherit autotools pkgconfig
 
