@@ -34,9 +34,8 @@ EXTRA_OEMAKE = "\
     DDR_CONFIG=${@bb.utils.contains('PACKAGECONFIG', 'ecc', '${OEI_DDR_CONFIG_ECC}', '${OEI_DDR_CONFIG}', d)} \
     DEBUG=1 \
     iee=${OEI_IEE} \
-    OEI_CROSS_COMPILE=arm-none-eabi-"
-
-EXTRA_OEMAKE:append:mx95-nxp-bsp = " r=${IMX_SOC_REV}"
+    OEI_CROSS_COMPILE=arm-none-eabi- \
+    r=${IMX_SOC_REV}"
 
 do_configure() {
     for oei_config in ${OEI_CONFIGS}; do
