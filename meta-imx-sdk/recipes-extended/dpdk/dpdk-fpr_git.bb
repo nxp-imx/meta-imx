@@ -9,7 +9,7 @@ SRC_URI = "${DPDK_FPR_SRC};branch=${SRCBRANCH}"
 DPDK_FPR_SRC ?= "git://github.com/nxp/dpdk-fpr;protocol=https"
 
 SRCBRANCH = "main"
-SRCREV = "83f0701658f565bf93b841b36b38b9db9f95c11b"
+SRCREV = "9e6c0b1e2230d37ed126e8f9ee28daa6e9dd1238"
 
 PV = "25.11+git"
 
