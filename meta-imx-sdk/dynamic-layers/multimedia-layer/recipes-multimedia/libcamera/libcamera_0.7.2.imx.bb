@@ -20,7 +20,7 @@ SRC_URI = " \
         git://git.libcamera.org/libcamera/libcamera.git;protocol=https;branch=master;tag=v${PV} \
 "
 
-SRCREV = "c6b8aec0bee1d21dee9388b251c0de0c2491d502" 
+SRCREV = "a9acc42df5e5cb7059942e862011883316b3732c"
 
 PE = "1"
 
@@ -115,7 +115,7 @@ SRC_URI:remove = "git://git.libcamera.org/libcamera/libcamera.git;protocol=https
 SRC_URI:prepend = "${LIBCAMERA_SRC};branch=${SRCBRANCH} "
 LIBCAMERA_SRC ?= "git://github.com/nxp-imx/libcamera.git;protocol=https"
 SRCBRANCH = "lf-6.18.54_2.2.0"
-SRCREV = "c6b8aec0bee1d21dee9388b251c0de0c2491d502" 
+SRCREV = "a9acc42df5e5cb7059942e862011883316b3732c"
 
 PACKAGECONFIG = "dng gst kms python"
 
