@@ -11,7 +11,7 @@ PV = "7.0.0+git"
 SRC_URI = "${EL2GO_AGENT_SRC};branch=${SRCBRANCH}"
 EL2GO_AGENT_SRC ?= "git://github.com/NXP/el2go-agent;protocol=https"
 SRCBRANCH = "release/v6.18.54-2.2.0-yocto"
-SRCREV = "5fe8ab07630f0ebcff05f8c8fd5810fdcdd280f6"
+SRCREV = "e5c5f18b5b25af1acd5d0cb154a87abfad117657"
 
 inherit cmake pkgconfig
 
