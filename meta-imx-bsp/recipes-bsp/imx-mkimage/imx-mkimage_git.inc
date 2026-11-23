@@ -7,7 +7,7 @@ SRC_URI = "${IMX_MKIMAGE_SRC};branch=${SRCBRANCH} \
 "
 IMX_MKIMAGE_SRC ?= "git://github.com/nxp-imx/imx-mkimage.git;protocol=https"
 SRCBRANCH = "lf-6.18.54_2.2.0"
-SRCREV = "5a65fd9dfde8275509adf569e4f8f1af1509274e"
+SRCREV = "c28dff44eab7362000a976516d4839ef25fea42e"
 
 BOOT_TOOLS = "imx-boot-tools"
 SYSROOT_DIRS += "/boot"
