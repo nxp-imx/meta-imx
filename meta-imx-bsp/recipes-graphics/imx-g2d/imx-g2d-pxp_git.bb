@@ -13,7 +13,7 @@ PV = "2.6.0+git"
 SRC_URI = "${IMX_G2D_PXP_SRC};branch=${SRCBRANCH}"
 IMX_G2D_PXP_SRC ?= "git://github.com/nxp-imx/imx-g2d-pxp.git;protocol=https"
 SRCBRANCH = "imx_2.6"
-SRCREV = "4c16d43368097b8a64a119f6ea0d8208bcc09c20"
+SRCREV = "0f6a3d0116ea2cf299b43395d5cee093e4fc740a"
 
 inherit use-imx-headers
 
