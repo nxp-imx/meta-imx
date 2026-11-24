@@ -9,7 +9,7 @@ DEPENDS = "gcc-arm-none-eabi-native"
 SRC_URI = "${IMX_OEI_SRC};branch=${SRCBRANCH}"
 IMX_OEI_SRC ?= "git://github.com/nxp-imx/imx-oei.git;protocol=https"
 SRCBRANCH = "master"
-SRCREV = "f8425bedb213496ffce21e57939ac23121f05285"
+SRCREV = "47c922e38b1ba130c2f96b1ea542458981c9ec09"
 
 inherit deploy
 
