@@ -18,7 +18,7 @@ DEPENDS = "libcamera"
 SRC_URI = "${NEO_IPA_UGUZZI_SRC};branch=${SRCBRANCH}"
 NEO_IPA_UGUZZI_SRC ?= "git://github.com/nxp-imx/neo-ipa-uguzzi;protocol=https"
 SRCBRANCH = "lf-6.18.54_2.2.0"
-SRCREV = "7cadda9bd88048fb51f19013423d2c46891c7432" 
+SRCREV = "433f93f7fe0c7c70d76421d6c8346715049a4e6d"
 
 inherit meson pkgconfig
 
