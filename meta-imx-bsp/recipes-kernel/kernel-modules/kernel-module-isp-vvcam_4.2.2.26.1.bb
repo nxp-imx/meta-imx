@@ -7,7 +7,7 @@ LIC_FILES_CHKSUM = "file://${S}/../LICENSE;md5=64381a6ea83b48c39fe524c85f65fb44"
 SRC_URI = "${ISP_KERNEL_SRC};branch=${SRCBRANCH}"
 ISP_KERNEL_SRC ?= "git://github.com/nxp-imx/isp-vvcam.git;protocol=https"
 SRCBRANCH = "lf-6.18.54_2.2.0"
-SRCREV = "22d25a980a2608195f99a44cc005facce06c1eb2"
+SRCREV = "bd583d5ee0f84e4e4f03f2c3130ae02d70cc1ee5"
 
 S = "${UNPACKDIR}/${BP}/vvcam/v4l2"
 
