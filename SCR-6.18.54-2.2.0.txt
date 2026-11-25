@@ -161,7 +161,7 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
 --------------------------------------------
 
 Package:                     imx-mkimage.git
-Version:                     
+Version:                     git
 Outgoing License:            GPL-2.0 
 License File:                LICENSE
 Package Category:            BSP
@@ -174,7 +174,7 @@ Origin:                      NXP (GPL-2.0)
 --------------------------------------------
 
 Package:                     imx-lib.git
-Version:                     
+Version:                     git
 Outgoing License:            LGPL-2.1 
 License File:                LICENSE
 Package Category:            BSP
@@ -186,7 +186,7 @@ Origin:                      NXP (LGPL-2.1)
 --------------------------------------------
 
 Package:                     imx-test.git
-Version:                     
+Version:                     git
 Outgoing License:            Each test has its own license. It is one of GPL-2.0 LGPL-2.1 or Apache-2.0
 License File:                LICENSE
 Package Category:            BSP
@@ -257,7 +257,7 @@ Origin:                      NXP (GPL-2.0)
 --------------------------------------------
 
 Package:                     imx-firmware.git
-Version:                     
+Version:                     git
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                LICENSE.txt
 Package Category:            BSP
@@ -271,7 +271,7 @@ Origin:                      brcm: Broadcom Corporation (LA_OPT_NXP_Software_Lic
 --------------------------------------------
 
 Package:                     mwifiex.git
-Version:                     
+Version:                     git
 Outgoing License:            GPL-2.0 
 License File:                LICENSE
 Package Category:            BSP
@@ -346,7 +346,7 @@ Origin:                      NXP (BSD-3-clause)
 --------------------------------------------
 
 Package:                     imx-kobs.git
-Version:                     
+Version:                     5.5
 Outgoing License:            GPL-2.0 
 License File:                LICENSE
 Package Category:            BSP
@@ -361,7 +361,7 @@ Origin:                      NXP (GPL-2.0)
 --------------------------------------------
 
 Package:                     imx-uuc.git
-Version:                     
+Version:                     git
 Outgoing License:            GPL-2.0 
 License File:                LICENSE
 Package Category:            BSP
@@ -453,7 +453,7 @@ Origin:                      NXP (GPL-2.0)
 --------------------------------------------
 
 Package:                     crypto-af-alg.git
-Version:                     
+Version:                     git
 Outgoing License:            BSD-3-Clause Additional distribution license granted - Section 2.3 applies
 License File:                LICENSE
 Package Category:            BSP
@@ -477,7 +477,7 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
 --------------------------------------------
 
 Package:                     imx-secure-enclave.git
-Version:                     
+Version:                     1.1.0
 Outgoing License:            BSD-3-Clause Additional distribution license granted - Section 2.3 applies
 License File:                LICENSE
 Package Category:            BSP
@@ -505,7 +505,7 @@ Origin:                      NXP (BSD-3-Clause)
 --------------------------------------------
 
 Package:                     itest.git
-Version:                     
+Version:                     git
 Outgoing License:            BSD-3-Clause 
 License File:                LICENSE
 Package Category:            BSP
@@ -517,7 +517,7 @@ Origin:                      NXP (BSD-3-Clause)
 --------------------------------------------
 
 Package:                     keyctl_caam.git
-Version:                     
+Version:                     git
 Outgoing License:            BSD-3-Clause 
 License File:                LICENSE
 Package Category:            BSP
@@ -543,7 +543,7 @@ Origin:                      NXP (Apache-2.0 OR GPL-2.0-or-later)
 --------------------------------------------
 
 Package:                     oem-prov-app.git
-Version:                     
+Version:                     2.4
 Outgoing License:            BSD-3-Clause 
 License File:                LICENSE
 Package Category:            BSP
@@ -567,7 +567,7 @@ Origin:                   Latchset (Apache-2.0) - https://github.com/latchset/pk
 --------------------------------------------
 
 Package:                     el2go-agent.git
-Version:                     git
+Version:                     7.0.0
 Outgoing License:            Apache-2.0 
 License File:                LICENSE
 Package Category:            BSP
@@ -621,7 +621,7 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
 --------------------------------------------
 
 Package:                     v2xsehsm.git
-Version:                     
+Version:                     0.7.0
 Outgoing License:            BSD-3-Clause 
 License File:                LICENSE
 Package Category:            BSP
@@ -633,7 +633,7 @@ Origin:                      NXP (BSD-3-Clause)
 --------------------------------------------
 
 Package:                     vtest.git
-Version:                     
+Version:                     0.5
 Outgoing License:            BSD-3-Clause 
 License File:                LICENSE
 Package Category:            BSP
@@ -1222,7 +1222,7 @@ Origin:                      VeriSilicon Inc. (LA_OPT_NXP_Software_License)
 --------------------------------------------
 
 Package:                     imx-alsa-plugins.git
-Version:                     
+Version:                     4.13
 Outgoing License:            GPL-2.0 
 License File:                LICENSE
 Package Category:            Multimedia
@@ -1560,7 +1560,7 @@ MachineLearning Packages
 --------------------------------------------
 
 Package:                     eiq-examples.git
-Version:                     
+Version:                     git
 Outgoing License:            Apache-2.0 
 License File:                LICENSE
 Package Category:            MachineLearning
@@ -1685,7 +1685,7 @@ Origin:                      NXP (MIT)
 --------------------------------------------
 
 Package:                     pytorch-release.git
-Version:                     
+Version:                     2.0.0
 Outgoing License:            BSD-3-Clause 
 License File:                LICENSE
 Package Category:            MachineLearning
