@@ -135,7 +135,7 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
 
 --------------------------------------------
 
-Package:                     firmware-ele-imx-3.1.0-38e2f56.bin
+Package:                     firmware-ele-imx-3.1.0-de828be.bin
 Version:                     3.1.0
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                COPYING
@@ -174,7 +174,7 @@ Origin:                      NXP (GPL-2.0)
 --------------------------------------------
 
 Package:                     imx-lib.git
-Version:                     git
+Version:                     5.9
 Outgoing License:            LGPL-2.1 
 License File:                LICENSE
 Package Category:            BSP
@@ -186,7 +186,7 @@ Origin:                      NXP (LGPL-2.1)
 --------------------------------------------
 
 Package:                     imx-test.git
-Version:                     git
+Version:                     7.0
 Outgoing License:            Each test has its own license. It is one of GPL-2.0 LGPL-2.1 or Apache-2.0
 License File:                LICENSE
 Package Category:            BSP
@@ -257,7 +257,7 @@ Origin:                      NXP (GPL-2.0)
 --------------------------------------------
 
 Package:                     imx-firmware.git
-Version:                     git
+Version:                     1.1
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                LICENSE.txt
 Package Category:            BSP
@@ -361,7 +361,7 @@ Origin:                      NXP (GPL-2.0)
 --------------------------------------------
 
 Package:                     imx-uuc.git
-Version:                     git
+Version:                     0.5.1
 Outgoing License:            GPL-2.0 
 License File:                LICENSE
 Package Category:            BSP
@@ -1020,7 +1020,7 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
 --------------------------------------------
 
 Package:                     imx-parser.git
-Version:                     git
+Version:                     4.11.2
 Outgoing License:            BSD-3-Clause 
 License File:                LICENSE.txt
 Package Category:            Multimedia
@@ -1034,7 +1034,7 @@ Origin:                      NXP (BSD-3-clause)
 --------------------------------------------
 
 Package:                     imx-mp4-parser.git
-Version:                     git
+Version:                     4.11.2
 Outgoing License:            BSD-3-Clause 
 License File:                LICENSE.txt
 Package Category:            Multimedia
@@ -1049,7 +1049,7 @@ Origin:                      NXP (BSD-3-clause)
 --------------------------------------------
 
 Package:                     imx-gst1.0-plugin.git
-Version:                     git
+Version:                     4.11.2
 Outgoing License:            LGPL-2.1 
 License File:                LICENSE.txt
 Package Category:            Multimedia
@@ -1153,7 +1153,7 @@ Origin:                      NXP (LA_OPT_NXP_Software_License)
 --------------------------------------------
 
 Package:                     imx-vpuwrap.git
-Version:                     git
+Version:                     4.11.2
 Outgoing License:            BSD-3-Clause 
 License File:                LICENSE.txt
 Package Category:            Multimedia
@@ -1222,7 +1222,7 @@ Origin:                      VeriSilicon Inc. (LA_OPT_NXP_Software_License)
 --------------------------------------------
 
 Package:                     imx-alsa-plugins.git
-Version:                     4.13
+Version:                     1.0.26
 Outgoing License:            GPL-2.0 
 License File:                LICENSE
 Package Category:            Multimedia
@@ -1774,7 +1774,7 @@ Origin:                      NXP (LA_OPT_Online Code Hosting NXP_Software_Licens
 
 --------------------------------------------
 
-Package:                     imx-nxp-ara2-3.0.1-d7613a8.bin
+Package:                     imx-nxp-ara2-3.0.1-3af7681.bin
 Version:                     3.0.1
 Outgoing License:            LA_OPT_NXP_Software_License v64.2 May 2026 Additional distribution license granted - Section 2.3 applies
 License File:                COPYING
