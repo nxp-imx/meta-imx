@@ -24,7 +24,7 @@ PSA_ARCH_TESTS_SRC_PATH = "../psa-arch-tests"
 
 SRCBRANCH_smw = "release/version_6.x"
 SRCBRANCH_psa = "main"
-SRCREV_smw = "90d8094f677b0c672f1e544ebabe388d03fcf70a"
+SRCREV_smw = "5fb836e62fa35128000b980288ad5f1c745a9355"
 SRCREV_psa = "463cb95ada820bc6f758d50066cf8c0ed5cc3a02"
 SRCREV_FORMAT = "smw_psa"
 
