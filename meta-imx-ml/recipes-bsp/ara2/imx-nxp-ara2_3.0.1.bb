@@ -6,6 +6,7 @@ LICENSE = "Proprietary & LGPL-2.1-or-later & Apache-2.0 & MIT & BSD-2-Clause & B
 LIC_FILES_CHKSUM = "file://COPYING;md5=ef4f968b9dae8ba406390cd617c2301d"
 
 LIC_FILES_CHKSUM += "\
+     file://usr/share/doc/rt-sdk-ara2/licenses/gstreamer-plugins-ara240/LICENSE.txt;md5=22ea34143b59cc3b12b8bf8b8ecebe88 \
      file://usr/share/doc/rt-sdk-ara2/licenses/proxy_ara240/Apache-2.0.txt;md5=175792518e4ac015ab6696d16c4f607e \
      file://usr/share/doc/rt-sdk-ara2/licenses/proxy_ara240/BSD-2-Clause_xxHash.txt;md5=eb59f7846f95bc2bd97b5a43d9532b51 \
      file://usr/share/doc/rt-sdk-ara2/licenses/proxy_ara240/BSD-3-Clause_CLI11.txt;md5=ed2b4d21cf1d8147851ad87a279d4426 \
