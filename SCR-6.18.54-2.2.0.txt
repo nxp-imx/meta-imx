@@ -972,7 +972,8 @@ Package Category:            Graphics
 Type of Content:             source
 Description and comments:    G2D implementation using PXP
 Release Location:            https://github.com/nxp-imx/imx-g2d-pxp -b lf-6.18.54-2.2.0
-Origin:                      NXP (Proprietary)
+Origin:                      NXP (BSD-3-Clause)
+                             Freescale Semiconductor, Inc. (BSD-3-Clause)
 
 --------------------------------------------
 
@@ -996,7 +997,7 @@ Package Category:            Graphics
 Type of Content:             source
 Description and comments:    Library to retrieve i.MX GPU performance data
 Release Location:            https://github.com/nxp-imx/libgpuperfcnt.git -b lf-6.18.54-2.2.0
-Origin:                      NXP (LA_OPT_NXP_Software_License)
+Origin:                      NXP (BSD-3-Clause)
 
 --------------------------------------------
 Multimedia Packages
@@ -1136,7 +1137,7 @@ Package Category:            Multimedia
 Type of Content:             source
 Description and comments:    NXP PDM to PCM Software Decimation SIMD Library
 Release Location:            https://github.com/nxp-imx/imx-sw-pdm -b lf-6.18.54-2.2.0
-Origin:                      NXP (LA_OPT_NXP_Software_License)
+Origin:                      NXP (BSD-3-Clause)
 
 --------------------------------------------
 
@@ -1148,7 +1149,7 @@ Package Category:            Multimedia
 Type of Content:             source
 Description and comments:    i.MX multimedia opencl converter library
 Release Location:            https://github.com/nxp-imx/imx-opencl-converter -b lf-6.18.54-2.2.0
-Origin:                      NXP (LA_OPT_NXP_Software_License)
+Origin:                      NXP (BSD-3-Clause)
 
 --------------------------------------------
 
@@ -1160,8 +1161,10 @@ Package Category:            Multimedia
 Type of Content:             source
 Description and comments:    i.MX VPU wrapper library
 Release Location:            https://github.com/nxp-imx/imx-vpuwrap.git -b lf-6.18.54-2.2.0
-Origin:                      NXP (LA_OPT_NXP_Software_License)
-                             sqlite (Public Domain) - http://www.hwaci.com/sw/sqlite/index.html
+Origin:                      NXP (BSD-3-Clause)
+                             Freescale Semiconductor, Inc. (BSD-3-Clause)
+File vpu_wrapper.go:         Apache License, Version 2.0
+                             Used in Android build
 
 --------------------------------------------
 
@@ -1295,7 +1298,7 @@ Package Category:            Multimedia
 Type of Content:             source
 Description and comments:    Synchronous Sample Rate Convertor for ARM Cortex-A
 Release Location:            https://github.com/nxp-imx/nxp-ssrc -b lf-6.18.54-2.2.0
-Origin:                      NXP (proprietary)
+Origin:                      NXP (BSD-3-Clause)
 
 --------------------------------------------
 
