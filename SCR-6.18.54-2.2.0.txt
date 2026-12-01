@@ -952,6 +952,8 @@ Package Category:            Graphics
 Type of Content:             source
 Description and comments:    G2D implementation using Vivante GPU
 Release Location:            https://github.com/nxp-imx/imx-gpu-g2d -b lf-6.18.54-2.2.0
+Origin:                      NXP (LA_OPT_NXP_Software_License)
+
 --------------------------------------------
 
 Package:                     imx-g2d-dpu.git
@@ -962,6 +964,8 @@ Package Category:            Graphics
 Type of Content:             source
 Description and comments:    G2D implementation using DPU
 Release Location:            https://github.com/nxp-imx/imx-dpu-g2d -b lf-6.18.54-2.2.0
+Origin:                      NXP (LA_OPT_NXP_Software_License)
+
 --------------------------------------------
 
 Package:                     imx-g2d-pxp.git
